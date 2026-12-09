@@ -1,0 +1,6453 @@
+{
+  "Meta": {
+    "minCSVersion": "v2.7.3",
+    "featuredIds": [
+      "clicksounds.default",
+      "doggie.doggie-click-pack",
+      "fluffyzeo.vxe-r1-pro-max",
+      "andarian.deepwooting-spam-version",
+      "sdslayer.sdslayer-click-pack",
+      "faazies.faazies-horrible-keyboard",
+      "dewbss.dewbss-wooting-80he",
+      "kazagd.kazagds-sayo",
+      "luke.lukes-toy-gun",
+      "andarian.andarians-sayodevice-no-deskmat",
+      "ayso.ajazz-ak680max-fn-key",
+      "yesimapotato.yesimapotatos-sayo-device-no-deskmat"
+    ]
+  },
+  "Packs": {
+    "Meme": [
+      {
+        "name": "Hit marker COD",
+        "id": "activision.hit-marker-cod",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Activision",
+            "type": "Main"
+          }
+        ],
+        "description": "Hit marker sound from the game Call of Duty",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/activision.hit-marker-cod.packgen.zip"
+      },
+      {
+        "name": "Spectre",
+        "id": "alanwalker.spectre",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Alan Walker",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/alanwalker.spectre.packgen.zip"
+      },
+      {
+        "name": "My Spacebar",
+        "id": "alguienengdxd.my-spacebar",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "alguienEnGDxd",
+            "gdAccountID": 27152006,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/alguienengdxd.my-spacebar.packgen.zip"
+      },
+      {
+        "name": "Bonk",
+        "id": "ballball.bonk",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Cheems (Balltze/Ball Ball)",
+            "type": "Main"
+          },
+          {
+            "name": "snootboopes",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/ballball.bonk.packgen.zip"
+      },
+      {
+        "name": "Starr Drop",
+        "id": "brawl-stars.starr-drop",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Brawl Stars",
+            "gdAccountID": 14527112,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/brawl-stars.starr-drop.packgen.zip"
+      },
+      {
+        "name": "c q cumber",
+        "id": "chickenstrip720.c-q-cumber",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "chickenstrip720",
+            "type": "Main"
+          }
+        ],
+        "description": "yes",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/chickenstrip720.c-q-cumber.packgen.zip"
+      },
+      {
+        "name": "Car Door Slam",
+        "id": "coop.cardoorslam",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "August",
+            "gdAccountID": 21207551,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/coop.cardoorslam.packgen.zip"
+      },
+      {
+        "name": "Desk Hit",
+        "id": "coop.deskhit",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "August",
+            "gdAccountID": 21207551,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/coop.deskhit.packgen.zip"
+      },
+      {
+        "name": "Discord Ping",
+        "id": "discord.ping",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Discord",
+            "type": "Main"
+          },
+          {
+            "name": "laxiscul",
+            "type": "Provider"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/discord.ping.packgen.zip"
+      },
+      {
+        "name": "goofypack",
+        "id": "fluffyzeo.goofypack",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "fluffyzeo",
+            "type": "Main"
+          }
+        ],
+        "description": "From ZCB's april fools",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/fluffyzeo.goofypack.packgen.zip"
+      },
+      {
+        "name": "WINDOWS XP BOOTUP",
+        "id": "gdiefer.windows-xp-bootup",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Gdiefer",
+            "type": "Main"
+          }
+        ],
+        "description": "windows XP bootup",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/gdiefer.windows-xp-bootup.packgen.zip"
+      },
+      {
+        "name": "Bad to the Bone",
+        "id": "george-thorogood.bad-to-the-bone",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "George Thorogood",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/george-thorogood.bad-to-the-bone.packgen.zip"
+      },
+      {
+        "name": "KingSammelot Boing",
+        "id": "kingsammelot.kingsammelot-boing",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "KingSammelot",
+            "gdAccountID": 7684191,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/kingsammelot.kingsammelot-boing.packgen.zip"
+      },
+      {
+        "name": "RussianGyat",
+        "id": "klyric.russiangyat",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Klyric",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/klyric.russiangyat.packgen.zip"
+      },
+      {
+        "name": "Congregation",
+        "id": "koraii.congregation",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Koraii",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/koraii.congregation.packgen.zip"
+      },
+      {
+        "name": "Dash",
+        "id": "mdk.dash",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Morgan David King (MDK)",
+            "type": "Main"
+          },
+          {
+            "name": "RobTop",
+            "gdAccountID": 71,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/mdk.dash.packgen.zip"
+      },
+      {
+        "name": "Critical Stop",
+        "id": "microsoft.critical-stop",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Microsoft",
+            "type": "Main"
+          }
+        ],
+        "description": "This Sound Is Used In Windows Vista to Windows 7.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/microsoft.critical-stop.packgen.zip"
+      },
+      {
+        "name": "User Account Control",
+        "id": "microsoft.user-account-control",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Microsoft",
+            "type": "Main"
+          }
+        ],
+        "description": "Windows 7",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/microsoft.user-account-control.packgen.zip"
+      },
+      {
+        "name": "Windows USB Sounds",
+        "id": "microsoft.win-usb",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Microsoft",
+            "type": "Main"
+          },
+          {
+            "name": "Cooper",
+            "gdAccountID": 21207551,
+            "type": "Provider"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/microsoft.win-usb.packgen.zip"
+      },
+      {
+        "name": "Windows 7 Ding",
+        "id": "microsoft.windows-7-ding",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Microsoft",
+            "type": "Main"
+          }
+        ],
+        "description": "Ding!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/microsoft.windows-7-ding.packgen.zip"
+      },
+      {
+        "name": "gfmeowpack",
+        "id": "minecraftweed.gfmeowpack",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "minecraftweed",
+            "type": "Main"
+          }
+        ],
+        "description": "meowww(5)",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/minecraftweed.gfmeowpack.packgen.zip"
+      },
+      {
+        "name": "Pukanya",
+        "id": "murzikmrt.pukanya",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "MurZikMRT",
+            "gdAccountID": 16151003,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/murzikmrt.pukanya.packgen.zip"
+      },
+      {
+        "name": "Baldis Basics Door",
+        "id": "mystman12.baldis-basics-door",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "mystman12",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/mystman12.baldis-basics-door.packgen.zip"
+      },
+      {
+        "name": "oh my god",
+        "id": "npesta.ohmygod",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "npesta",
+            "gdAccountID": 1507703,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/npesta.ohmygod.packgen.zip"
+      },
+      {
+        "name": "FAHHHHH",
+        "id": "promi3ls.fahhhhh",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "promi3ls",
+            "type": "Main"
+          }
+        ],
+        "description": "FAHHHH is a cool sound for geodash and i hope u enjoy it bc it very cooooooooool",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/promi3ls.fahhhhh.packgen.zip"
+      },
+      {
+        "name": "Riot Swag",
+        "id": "riot.swag",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Riot",
+            "gdAccountID": 37415,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/riot.swag.packgen.zip"
+      },
+      {
+        "name": "Gravity Coil",
+        "id": "roblox.gravitycoil",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Roblox",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/roblox.gravitycoil.packgen.zip"
+      },
+      {
+        "name": "GD Death",
+        "id": "robtop.gd-death",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "RobTop",
+            "gdAccountID": 71,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/robtop.gd-death.packgen.zip"
+      },
+      {
+        "name": "Abyss of Darkness dash orb",
+        "id": "shadowbeatz.abyss-of-darkness-dash-orb",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "ShadowBeatz",
+            "type": "Main"
+          }
+        ],
+        "description": "The dash orb jumpscare in Abyss of Darkness by Exen. This would be a new jumpscare lmao. Inspired by OneAlphaHelix's Limbo Completion.",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/shadowbeatz.abyss-of-darkness-dash-orb.packgen.zip"
+      },
+      {
+        "name": "Fire in the Hole",
+        "id": "stormwave.fireinthehole",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Joe",
+            "type": "Main"
+          },
+          {
+            "name": "Art (Founder of Stormwave Audio)",
+            "type": "Main"
+          },
+          {
+            "name": "Stormwave Audio",
+            "type": "Main"
+          },
+          {
+            "name": "Beat",
+            "gdAccountID": 13873867,
+            "type": "Provider"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/stormwave.fireinthehole.packgen.zip"
+      },
+      {
+        "name": "Taco Bell",
+        "id": "tacobell.bell",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Taco Bell",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/tacobell.bell.packgen.zip"
+      },
+      {
+        "name": "tada",
+        "id": "tada.tada",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "tada",
+            "type": "Main"
+          }
+        ],
+        "description": "tada",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/tada.tada.packgen.zip"
+      },
+      {
+        "name": "UwU",
+        "id": "therealkeanan00.uwu",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "therealKeanan00",
+            "gdAccountID": 30576486,
+            "type": "Main"
+          }
+        ],
+        "description": "Says uwuwuwuwuwuwuwuwuwuwuwuwu",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/therealkeanan00.uwu.packgen.zip"
+      },
+      {
+        "name": "Tiktok",
+        "id": "tiktok.tiktok",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "TikTok",
+            "type": "Main"
+          },
+          {
+            "name": "TikTok TTS",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/tiktok.tiktok.packgen.zip"
+      },
+      {
+        "name": "21 Click Sound",
+        "id": "unknown.21-click-sound",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.21-click-sound.packgen.zip"
+      },
+      {
+        "name": "aughhh",
+        "id": "unknown.aughhh",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.aughhh.packgen.zip"
+      },
+      {
+        "name": "Meow",
+        "id": "unknown.el-gato",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.el-gato.packgen.zip"
+      },
+      {
+        "name": "hambuger",
+        "id": "unknown.hamburger",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.hamburger.packgen.zip"
+      },
+      {
+        "name": "huh",
+        "id": "unknown.huh",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.huh.packgen.zip"
+      },
+      {
+        "name": "Metal Pipe",
+        "id": "unknown.metalpipe",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.metalpipe.packgen.zip"
+      },
+      {
+        "name": "Plate Breaking",
+        "id": "unknown.plate",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.plate.packgen.zip"
+      },
+      {
+        "name": "Pluh",
+        "id": "unknown.pluh",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.pluh.packgen.zip"
+      },
+      {
+        "name": "SND Mystery",
+        "id": "unknown.snd-mystery",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "description": "Added for ratrayce",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.snd-mystery.packgen.zip"
+      },
+      {
+        "name": "Soda",
+        "id": "unknown.soda",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.soda.packgen.zip"
+      },
+      {
+        "name": "Spongebob Bwomp",
+        "id": "unknown.spongebob-bwomp",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "description": "Uploaded for raytrayce",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.spongebob-bwomp.packgen.zip"
+      },
+      {
+        "name": "Sweet kitty meow",
+        "id": "unknown.sweet-kitty-meow",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "gdAccountID": 37717746,
+            "type": "Main"
+          }
+        ],
+        "description": "just for cat sound",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.sweet-kitty-meow.packgen.zip"
+      },
+      {
+        "name": "Water on the Hill",
+        "id": "unknown.wateronthehill",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.wateronthehill.packgen.zip"
+      },
+      {
+        "name": "Aw dang it",
+        "id": "uproxide.awdangit",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Uproxide",
+            "gdAccountID": 25397826,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/uproxide.awdangit.packgen.zip"
+      },
+      {
+        "name": "Vine Boom",
+        "id": "vine.boom",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Vine (RIP)",
+            "type": "Main"
+          },
+          {
+            "name": "Beat",
+            "gdAccountID": 13873867,
+            "type": "Provider"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/vine.boom.packgen.zip"
+      },
+      {
+        "name": "Bwomp",
+        "id": "waterflame.bwomp",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Waterflame",
+            "type": "Main"
+          },
+          {
+            "name": "Beat",
+            "gdAccountID": 13873867,
+            "type": "Provider"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/waterflame.bwomp.packgen.zip"
+      },
+      {
+        "name": "i looove gd cologne",
+        "id": "wulzy.gdcologne",
+        "version": 1,
+        "type": "Meme",
+        "authors": [
+          {
+            "name": "Wulzy",
+            "gdAccountID": 1373926,
+            "type": "Main"
+          },
+          {
+            "name": "Colon",
+            "gdAccountID": 106255,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/wulzy.gdcologne.packgen.zip"
+      }
+    ],
+    "Useful": [
+      {
+        "name": "0pacitys Clicks V2",
+        "id": "0pacity.0pacitys-clicks-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "0pacity",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/0pacity.0pacitys-clicks-v2.packgen.zip"
+      },
+      {
+        "name": "Bloody Mouse",
+        "id": "aceofspades.bloody",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "aceofspades",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/aceofspades.bloody.packgen.zip"
+      },
+      {
+        "name": "Acer Spare Mouse",
+        "id": "acer.acer-spare-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Acer",
+            "type": "Main"
+          }
+        ],
+        "description": "Acer Spare Mouse From ZCB Live (2026 Version)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/acer.acer-spare-mouse.packgen.zip"
+      },
+      {
+        "name": "alexg502",
+        "id": "alex.alexg502",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "alex",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/alex.alexg502.packgen.zip"
+      },
+      {
+        "name": "alices SayoDevice O3C",
+        "id": "alicemiku.alices-sayodevice-o3c",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "alicemiku",
+            "gdAccountID": 14455791,
+            "type": "Main"
+          }
+        ],
+        "description": "my sayo device sounds :3c",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/alicemiku.alices-sayodevice-o3c.packgen.zip"
+      },
+      {
+        "name": "Andarians G502 Hero",
+        "id": "andarian.andarians-g502-hero",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "remake and (hopefully) better optimized version of my (old/unreleased/deleted) G502 Hero clickpack! clicks all made by @andarianwx on mobile.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-g502-hero.packgen.zip"
+      },
+      {
+        "name": "Andarians Keyboard Enter Key",
+        "id": "andarian.andarians-keyboard-enter-key",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "The NumEnter key on my keyboard that i used to play GD with it. Switches are the Leobog Graywood V3 which they are extremely budget. Clicks made by Andarian (me)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-keyboard-enter-key.packgen.zip"
+      },
+      {
+        "name": "Andarians Laptop Spacebar V2",
+        "id": "andarian.andarians-laptop-spacebar-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "another laptop spacebar clickpack!!! Idk which one was that but i recorded it on a kind of uh... hp laptop like 100 miles away from home. clickpack cut by me, enjoy!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-laptop-spacebar-v2.packgen.zip"
+      },
+      {
+        "name": "Andarians mobile taps",
+        "id": "andarian.andarians-mobile-taps",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          },
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "description": "Clicks recorded by me and cut by nywall. Probably one of my best packs yet.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-mobile-taps.packgen.zip"
+      },
+      {
+        "name": "Andarians Mobile Taps V2",
+        "id": "andarian.andarians-mobile-taps-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "Mobile Taps (or tablet taps) pack recorded and cut by Andarian. V2 Version now out with more satisfying and louder taps.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-mobile-taps-v2.packgen.zip"
+      },
+      {
+        "name": "Andarians SayoDevice no deskmat",
+        "id": "andarian.andarians-sayodevice-no-deskmat",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-sayodevice-no-deskmat.packgen.zip"
+      },
+      {
+        "name": "Andarians SayoDevice no deskmat v3",
+        "id": "andarian.andarians-sayodevice-no-deskmat-v3",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-sayodevice-no-deskmat-v3.packgen.zip"
+      },
+      {
+        "name": "Andarians SayoDevice O3C",
+        "id": "andarian.andarians-sayodevice-o3c",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-sayodevice-o3c.packgen.zip"
+      },
+      {
+        "name": "Andarians SayoDevice O3C V2",
+        "id": "andarian.andarians-sayodevice-o3c-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "The extension/remake/replacement of the \"Andarian's SayoDevice no deskmat\" pack with 100 sounds and 3 hours worth of cutting to make my best click pack ever yet. Clicks recorded and cut by Andarian (me) on mobile.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-sayodevice-o3c-v2.packgen.zip"
+      },
+      {
+        "name": "Andarians Spacebar",
+        "id": "andarian.andarians-spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-spacebar.packgen.zip"
+      },
+      {
+        "name": "Andarian's up arrow",
+        "id": "andarian.andarians-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": "27823067",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.andarians-up-arrow.packgen.zip"
+      },
+      {
+        "name": "Aula F75 Up Arrow",
+        "id": "andarian.aula-f75-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "up arrow of my new best keyboard (aula f75)!!! it comes with stock reaper switches and they do sounds very gud (thocky lol).",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.aula-f75-up-arrow.packgen.zip"
+      },
+      {
+        "name": "Cheap logitech mouse",
+        "id": "andarian.cheap-logitech-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.cheap-logitech-mouse.packgen.zip"
+      },
+      {
+        "name": "Deepwooting spam version",
+        "id": "andarian.deepwooting-spam-version",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": null,
+            "type": "Main"
+          }
+        ],
+        "description": "very good clickpack for spam souns very well",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.deepwooting-spam-version.packgen.zip"
+      },
+      {
+        "name": "Gateron Yellow switches",
+        "id": "andarian.gateron-yellow-switches",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "Alpha version of Gateron Yellow switches, before i remake it again. Clicks made by Andarian",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.gateron-yellow-switches.packgen.zip"
+      },
+      {
+        "name": "HP EliteBook Laptop Spacebar",
+        "id": "andarian.hp-elitebook-laptop-spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "Version 1: Initial release. I added the version info for updates in near future. The pack of my old, but gold laptop that i used to work and play on it in the past years, and i still kept it somehow so i made a laptop spacebar clickpack out of that. Pack will be updated and Version 1 is also avaliable in ZCB. I will extend and update this pack in this weekend or later, and also i made the sounds have stereo channels to avoid bugs.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.hp-elitebook-laptop-spacebar.packgen.zip"
+      },
+      {
+        "name": "Keychron K4 Up Arrow",
+        "id": "andarian.keychron-k4-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "another keyboard clickpack by me. i don't know what was im doing, but im bored.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.keychron-k4-up-arrow.packgen.zip"
+      },
+      {
+        "name": "Logitech MX Anywhere 2S",
+        "id": "andarian.logitech-mx-anywhere-2s",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.logitech-mx-anywhere-2s.packgen.zip"
+      },
+      {
+        "name": "rattly leobog numpad key",
+        "id": "andarian.rattly-leobog-numpad-key",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarian",
+            "gdAccountID": 27823067,
+            "type": "Main"
+          }
+        ],
+        "description": "Rattly numpad key with the Leobog Graywood V3 shaft switch. Clicks made all by Andarian (me).",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarian.rattly-leobog-numpad-key.packgen.zip"
+      },
+      {
+        "name": "Andarians sayo v5",
+        "id": "andarians.andarians-sayo-v5",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarians",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarians.andarians-sayo-v5.packgen.zip"
+      },
+      {
+        "name": "Andarians minus key",
+        "id": "andarianwx.andarians-minus-key",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarianwx",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarianwx.andarians-minus-key.packgen.zip"
+      },
+      {
+        "name": "Andarians sayo device v3",
+        "id": "andarianwx.andarians-sayo-device-v3",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Andarianwx",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarianwx.andarians-sayo-device-v3.packgen.zip"
+      },
+      {
+        "name": "Andarians sayo no deskmat alpha",
+        "id": "andarianwx.andarians-sayo-no-deskmat-alpha",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "andarianwx",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/andarianwx.andarians-sayo-no-deskmat-alpha.packgen.zip"
+      },
+      {
+        "name": "Anthonys SayoDevice O3C Click",
+        "id": "anthony.anthonys-sayodevice-o3c-click",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Anthony",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/anthony.anthonys-sayodevice-o3c-click.packgen.zip"
+      },
+      {
+        "name": "Sayo clicks",
+        "id": "asyo.sayo-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Asyo",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/asyo.sayo-clicks.packgen.zip"
+      },
+      {
+        "name": "Axi-Sayo V4",
+        "id": "axi.axi-sayo-v4",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "axi",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/axi.axi-sayo-v4.packgen.zip"
+      },
+      {
+        "name": "Ajazz ak680max fn key",
+        "id": "ayso.ajazz-ak680max-fn-key",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Ayso",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/ayso.ajazz-ak680max-fn-key.packgen.zip"
+      },
+      {
+        "name": "azurizeds 60he-pbtkeycaps",
+        "id": "azurized.azurizeds-60he-pbtkeycaps",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "azurized",
+            "type": "Main"
+          }
+        ],
+        "description": "Custom-modded Wooting 60HE with a solid aluminum case, dye-sub PBT keycaps, and internal mods for cleaner, deeper-sounding clicks.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/azurized.azurizeds-60he-pbtkeycaps.packgen.zip"
+      },
+      {
+        "name": "Aula F75 Pack",
+        "id": "baguettegun.aula-f75-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "BaguetteGun",
+            "gdAccountID": 38327293,
+            "type": "Main"
+          }
+        ],
+        "description": "Brah",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/baguettegun.aula-f75-pack.packgen.zip"
+      },
+      {
+        "name": "Mobile Ground Tap",
+        "id": "bbobxd.mobile-ground-tap",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "bbobxD",
+            "gdAccountID": 31204671,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/bbobxd.mobile-ground-tap.packgen.zip"
+      },
+      {
+        "name": "Bubbly Pops",
+        "id": "beat.bubbly-pops",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Beat",
+            "gdAccountID": 13873867,
+            "type": "Main"
+          }
+        ],
+        "description": "Former default pack of the Click Sounds mod. Made with help from zxset.",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/beat.bubbly-pops.packgen.zip"
+      },
+      {
+        "name": "PlayStation 5 Dualsense Controller",
+        "id": "beat.playstation-5-dualsense-controller",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Beat",
+            "type": "Main"
+          }
+        ],
+        "description": "The cross button of the Dualsense controller.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/beat.playstation-5-dualsense-controller.packgen.zip"
+      },
+      {
+        "name": "osu hit copy",
+        "id": "beats.osu-hit-copy",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "beats",
+            "gdAccountID": 35178912,
+            "type": "Main"
+          }
+        ],
+        "description": "osu hit copy",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/beats.osu-hit-copy.packgen.zip"
+      },
+      {
+        "name": "Big Johns SayoDevice",
+        "id": "big-john.big-johns-sayodevice",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "big john",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/big-john.big-johns-sayodevice.packgen.zip"
+      },
+      {
+        "name": "GMMK Pro",
+        "id": "bitah.gmmk-pro",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Bitah",
+            "type": "Main"
+          }
+        ],
+        "description": "gmmk pro keyboard with hmx latte switches",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/bitah.gmmk-pro.packgen.zip"
+      },
+      {
+        "name": "RK61 Up Arrow",
+        "id": "bitah.rk61-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Bitah",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/bitah.rk61-up-arrow.packgen.zip"
+      },
+      {
+        "name": "SayoDevice O3C V2",
+        "id": "bitah.sayodevice-o3c-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "bitah",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/bitah.sayodevice-o3c-v2.packgen.zip"
+      },
+      {
+        "name": "Bo Clicks",
+        "id": "bobobobobobobo.bo-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "BoBoBoBoBoBoBo",
+            "gdAccountID": 9467426,
+            "type": "Main"
+          }
+        ],
+        "description": "BoBoBoBoBoBoBo's mouse, used in his GD videos in the past.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/bobobobobobobo.bo-clicks.packgen.zip"
+      },
+      {
+        "name": "razor huntsman v4",
+        "id": "caapie.razor-huntsman-v4",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "caapie",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/caapie.razor-huntsman-v4.packgen.zip"
+      },
+      {
+        "name": "carbonatedmilk model o v2",
+        "id": "carbonatedmilk.carbonatedmilk-model-o-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "carbonatedmilk",
+            "type": "Main"
+          }
+        ],
+        "description": "clickpack by @carbonatedmilk__ on zcb server.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/carbonatedmilk.carbonatedmilk-model-o-v2.packgen.zip"
+      },
+      {
+        "name": "Cats Mouse",
+        "id": "catkgaming.cats-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "CatKGaming",
+            "gdAccountID": 26670396,
+            "type": "Main"
+          }
+        ],
+        "description": "Some click sounds I recorded with my mouse!!! I don't know what kind of mouse this is, it's just the one that came with my computer.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/catkgaming.cats-mouse.packgen.zip"
+      },
+      {
+        "name": "Cats Sayo V2",
+        "id": "catkgaming.cats-sayo-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "CatKGaming",
+            "gdAccountID": 26670396,
+            "type": "Main"
+          }
+        ],
+        "description": "A better version of another pack I made, with more sounds and (hopefully) better audio quality!!!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/catkgaming.cats-sayo-v2.packgen.zip"
+      },
+      {
+        "name": "Cats Sayodevice",
+        "id": "catkgaming.cats-sayodevice",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "CatKGaming",
+            "type": "Main"
+          }
+        ],
+        "description": "Sounds I recorded myself using my sayodevice!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/catkgaming.cats-sayodevice.packgen.zip"
+      },
+      {
+        "name": "Logitech G PRO Keyboard",
+        "id": "ciganxxx.logitech-g-pro",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "CiganXXX",
+            "gdAccountID": 32285568,
+            "type": "Main"
+          }
+        ],
+        "description": "Unknown",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/ciganxxx.logitech-g-pro.packgen.zip"
+      },
+      {
+        "name": "Default",
+        "id": "clicksounds.default",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Click Sounds",
+            "type": "Main"
+          }
+        ],
+        "description": "Default pack of the Click Sounds Full mod. Always available as 'yesimapotato's sayo pink switches' by yesimapotato.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/clicksounds.default.packgen.zip"
+      },
+      {
+        "name": "clowdys aula keyboard",
+        "id": "clowdy.clowdys-aula-keyboard",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "clowdy",
+            "gdAccountID": 6026057,
+            "type": "Main"
+          }
+        ],
+        "description": "all sounds are recorded and polished on FL Studio",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/clowdy.clowdys-aula-keyboard.packgen.zip"
+      },
+      {
+        "name": "Crtain4 Up Arrow",
+        "id": "crtain4.crtain4-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Crtain4",
+            "type": "Main"
+          }
+        ],
+        "description": "Crtain4 Up Arrow",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/crtain4.crtain4-up-arrow.packgen.zip"
+      },
+      {
+        "name": "Cursed (Player)",
+        "id": "cursed.clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Cursed",
+            "gdAccountID": 5603286,
+            "type": "Main"
+          },
+          {
+            "name": "Beat",
+            "gdAccountID": 13873867,
+            "type": "Provider"
+          },
+          {
+            "name": "sakariya",
+            "type": "Requester"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/cursed.clicks.packgen.zip"
+      },
+      {
+        "name": "Cursed Clicks 2023",
+        "id": "cursed.cursed-clicks-2023",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Cursed",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/cursed.cursed-clicks-2023.packgen.zip"
+      },
+      {
+        "name": "CherryMX Linear Red",
+        "id": "cut1eee.cherrymx-linear-red",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Cut1eee",
+            "gdAccountID": 29696759,
+            "type": "Main"
+          }
+        ],
+        "description": "CherryMX's Red key.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/cut1eee.cherrymx-linear-red.packgen.zip"
+      },
+      {
+        "name": "Laptop Spacebar",
+        "id": "cuuh.laptop-spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "cuuh",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/cuuh.laptop-spacebar.packgen.zip"
+      },
+      {
+        "name": "Dewbss Wooting 80HE",
+        "id": "dewbss.dewbss-wooting-80he",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Dewbss",
+            "gdAccountID": 28092014,
+            "type": "Main"
+          }
+        ],
+        "description": "Recorded for Click Sounds by Dewbbs, cut by Beat.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/dewbss.dewbss-wooting-80he.packgen.zip"
+      },
+      {
+        "name": "Doggie",
+        "id": "doggie.clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Doggie",
+            "gdAccountID": 175605,
+            "type": "Main"
+          },
+          {
+            "name": "edgelordplayer",
+            "type": "Provider"
+          },
+          {
+            "name": "Morseful",
+            "type": "Requester"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/doggie.clicks.packgen.zip"
+      },
+      {
+        "name": "Doggie Click Pack",
+        "id": "doggie.doggie-click-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Doggie",
+            "gdAccountID": 175605,
+            "type": "Main"
+          }
+        ],
+        "description": "The new sounds of Doggie's Wooting 80HE keyboard. Clicks recorded by Doggie (himself), hosted by Beat, cut by Andarian (me) <3",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/doggie.doggie-click-pack.packgen.zip"
+      },
+      {
+        "name": "Doggie Clicks December 2025",
+        "id": "doggie.doggie-clicks-december-2025",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Doggie",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/doggie.doggie-clicks-december-2025.packgen.zip"
+      },
+      {
+        "name": "Doggie G502 Hero",
+        "id": "doggie.doggie-g502-hero",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Doggie",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/doggie.doggie-g502-hero.packgen.zip"
+      },
+      {
+        "name": "Doggie New clicks 2026",
+        "id": "doggie.doggie-new-clicks-2026",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Doggie",
+            "type": "Main"
+          }
+        ],
+        "description": "Doogie",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/doggie.doggie-new-clicks-2026.packgen.zip"
+      },
+      {
+        "name": "doggies NEWEST july 2026 clicks",
+        "id": "doggie.doggies-newest-july-2026-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Doggie",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/doggie.doggies-newest-july-2026-clicks.packgen.zip"
+      },
+      {
+        "name": "NormiePack",
+        "id": "exparaigon.normiepack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Exparaigon",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/exparaigon.normiepack.packgen.zip"
+      },
+      {
+        "name": "Faazies Horrible Keyboard",
+        "id": "faazies.faazies-horrible-keyboard",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Faazie",
+            "gdAccountID": 18134882,
+            "type": "Main"
+          }
+        ],
+        "description": "The releases sound like clicks. That is how bad this keyboard is. Cut and packed by Beat (creator of Click Sounds)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/faazies.faazies-horrible-keyboard.packgen.zip"
+      },
+      {
+        "name": "sayodevice gateron jade pro",
+        "id": "fazessz.sayodevice-gateron-jade-pro",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "fazessz",
+            "gdAccountID": null,
+            "type": "Main"
+          }
+        ],
+        "description": "the best clickpack, realistic clicks, very nice sounds.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/fazessz.sayodevice-gateron-jade-pro.packgen.zip"
+      },
+      {
+        "name": "fin3k clickpack 2026",
+        "id": "fin3k.fin3k-clickpack-2026",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "fin3k",
+            "type": "Main"
+          }
+        ],
+        "description": "fin3k's clickpack's from 2026",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/fin3k.fin3k-clickpack-2026.packgen.zip"
+      },
+      {
+        "name": "FluffyGMD-apexprotkl",
+        "id": "fluffygmd.fluffygmd-apexprotkl",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "FluffyGMD",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/fluffygmd.fluffygmd-apexprotkl.packgen.zip"
+      },
+      {
+        "name": "Used logitech g305 mouse",
+        "id": "fluffynator.used-logitech-g305-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "fluffynator",
+            "gdAccountID": 15186557,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/fluffynator.used-logitech-g305-mouse.packgen.zip"
+      },
+      {
+        "name": "VXE R1 Pro Max",
+        "id": "fluffyzeo.vxe-r1-pro-max",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "fluffyzeo",
+            "type": "Main"
+          }
+        ],
+        "description": "Mouse: VXE (aka VGN) R1 Pro Max (Kailh White Sword switches); use ZCB to get the full pack with 97 sounds; Credit: zeo (fluffyzeo on discord)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/fluffyzeo.vxe-r1-pro-max.packgen.zip"
+      },
+      {
+        "name": "Zeos Razer Deathadder",
+        "id": "fluffyzeo.zeos-razer-deathadder",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "fluffyzeo",
+            "type": "Main"
+          }
+        ],
+        "description": "Credit: zeo (fluffyzeo on discord); full clickpack available in zcb",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/fluffyzeo.zeos-razer-deathadder.packgen.zip"
+      },
+      {
+        "name": "Flushymelons Yunzii x71",
+        "id": "flushymelon.flushymelons-yunzii-x71",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Flushymelon",
+            "gdAccountID": 24845607,
+            "type": "Main"
+          }
+        ],
+        "description": "the click sounds of my keyboard",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/flushymelon.flushymelons-yunzii-x71.packgen.zip"
+      },
+      {
+        "name": "fredus clicks",
+        "id": "fredus.fredus-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Fredus",
+            "gdAccountID": 31214088,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/fredus.fredus-clicks.packgen.zip"
+      },
+      {
+        "name": "G4b1 Gateron Yellow Switches",
+        "id": "g4b1.g4b1-gateron-yellow-switches",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "G4b1",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/g4b1.g4b1-gateron-yellow-switches.packgen.zip"
+      },
+      {
+        "name": "Steam Deck Triggers",
+        "id": "glvssy.steam-deck-triggers",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Glvssy",
+            "gdAccountID": 36186588,
+            "type": "Main"
+          }
+        ],
+        "description": "ehh steam deck user… second retry :p",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/glvssy.steam-deck-triggers.packgen.zip"
+      },
+      {
+        "name": "HiLol’s Wooting 60 He v2",
+        "id": "hilol.hilols-wooting-60-he-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "HiLol",
+            "type": "Main"
+          }
+        ],
+        "description": "edited by yesimapotato",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/hilol.hilols-wooting-60-he-v2.packgen.zip"
+      },
+      {
+        "name": "ANKER Mouse 1",
+        "id": "hor1zon-gd.anker-mouse-1",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Hor1zon GD",
+            "type": "Main"
+          }
+        ],
+        "description": "For legit players only !!! (Made In Ukraine)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/hor1zon-gd.anker-mouse-1.packgen.zip"
+      },
+      {
+        "name": "Ians Mobile Taps",
+        "id": "ian.ians-mobile-taps",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "ian",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/ian.ians-mobile-taps.packgen.zip"
+      },
+      {
+        "name": "Icedaggers KeyPad 0 Click",
+        "id": "icedagger.icedaggers-keypad-0-click",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Icedagger",
+            "gdAccountID": 26554354,
+            "type": "Main"
+          }
+        ],
+        "description": "I made this for fun because I have nothing else to do in my spare time. Also half the sounds are different because my key is broken.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/icedagger.icedaggers-keypad-0-click.packgen.zip"
+      },
+      {
+        "name": "iDisagrRee Mouse Pack",
+        "id": "idisagrreee.idisagrree-mouse-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "iDisagrReee",
+            "gdAccountID": 31921978,
+            "type": "Main"
+          }
+        ],
+        "description": "10 Different mouse clicks and releases",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/idisagrreee.idisagrree-mouse-pack.packgen.zip"
+      },
+      {
+        "name": "Samsung AA-MR1D9TB Mouse",
+        "id": "imsgdo.aa-mr1d9tb",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Imsgdo",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/imsgdo.aa-mr1d9tb.packgen.zip"
+      },
+      {
+        "name": "Redragon K630",
+        "id": "insast.redragon-k630",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Insast",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/insast.redragon-k630.packgen.zip"
+      },
+      {
+        "name": "Logitech G413 TKL",
+        "id": "isaac.logitech-g413-tkl",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "isaac",
+            "gdAccountID": 14716714,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/isaac.logitech-g413-tkl.packgen.zip"
+      },
+      {
+        "name": "ATK A9 Plus 2.0",
+        "id": "iyaross.atk-a9-plus-2-0",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "iyaross",
+            "gdAccountID": 14674618,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/iyaross.atk-a9-plus-2-0.packgen.zip"
+      },
+      {
+        "name": "Cidoo QK100 Arrow up",
+        "id": "iyaross.cidoo-qk100-arrow-up",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "iyaross",
+            "gdAccountID": 14674618,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/iyaross.cidoo-qk100-arrow-up.packgen.zip"
+      },
+      {
+        "name": "Lenovo Wired Mouse - SM50F76959",
+        "id": "justadude64.lenovo-wired-mouse---sm50f76959",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "JustADude64",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/justadude64.lenovo-wired-mouse---sm50f76959.packgen.zip"
+      },
+      {
+        "name": "KazaGDs Sayo",
+        "id": "kazagd.kazagds-sayo",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "KazaGD",
+            "gdAccountID": 6273125,
+            "type": "Main"
+          }
+        ],
+        "description": "Cut by Beat from Click Sounds Geode.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/kazagd.kazagds-sayo.packgen.zip"
+      },
+      {
+        "name": "kwoojeks clicks",
+        "id": "kwoojek.kwoojeks-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "kwoojek",
+            "gdAccountID": 30472069,
+            "type": "Main"
+          }
+        ],
+        "description": "MY SUPER COOL CLICKS",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/kwoojek.kwoojeks-clicks.packgen.zip"
+      },
+      {
+        "name": "Creamy Clicks",
+        "id": "lawfuldmcboo.creamy-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "LawfulDmcBoo",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/lawfuldmcboo.creamy-clicks.packgen.zip"
+      },
+      {
+        "name": "Lawfuls Clicks",
+        "id": "lawfuldmcboo.lawfuls-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "LawfulDmcBoo",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/lawfuldmcboo.lawfuls-clicks.packgen.zip"
+      },
+      {
+        "name": "Old Office Mouse",
+        "id": "lazai.old-office-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Lazai",
+            "gdAccountID": 25147015,
+            "type": "Main"
+          }
+        ],
+        "description": "Old Office's Mouse click sounds.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/lazai.old-office-mouse.packgen.zip"
+      },
+      {
+        "name": "Electro Mouse",
+        "id": "lofracotestinogd.electro-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "LofracotestinoGD",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/lofracotestinogd.electro-mouse.packgen.zip"
+      },
+      {
+        "name": "monsgeek fun 60 pro",
+        "id": "loliklee.monsgeek-fun-60-pro",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "loliklee",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/loliklee.monsgeek-fun-60-pro.packgen.zip"
+      },
+      {
+        "name": "Lolwut Click Pack",
+        "id": "lolwut.lolwut-click-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "lolwut",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/lolwut.lolwut-click-pack.packgen.zip"
+      },
+      {
+        "name": "Lukes Toy Gun",
+        "id": "luke.lukes-toy-gun",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Luke",
+            "gdAccountID": 39021138,
+            "type": "Main"
+          }
+        ],
+        "description": "Cut by Beat from Click Sounds Geode",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/luke.lukes-toy-gun.packgen.zip"
+      },
+      {
+        "name": "Redragon Kumara K552-2",
+        "id": "lulildo.redragon-kumara-k552-2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "lulildo",
+            "type": "Main"
+          }
+        ],
+        "description": "Keyboard sounds from the Redragon Kumara K552-2.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/lulildo.redragon-kumara-k552-2.packgen.zip"
+      },
+      {
+        "name": "M4rks Clicks",
+        "id": "m4rk.m4rks-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "M4rk",
+            "type": "Main"
+          }
+        ],
+        "description": "another popular used a lot for showcasing :3. made by m4rkgd",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/m4rk.m4rks-clicks.packgen.zip"
+      },
+      {
+        "name": "m4rks Logitech G502",
+        "id": "m4rk.m4rks-logitech-g502",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "m4rk",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/m4rk.m4rks-logitech-g502.packgen.zip"
+      },
+      {
+        "name": "m4rks Viper 8k",
+        "id": "m4rk.m4rks-viper-8k",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "m4rk",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/m4rk.m4rks-viper-8k.packgen.zip"
+      },
+      {
+        "name": "M4rkViper5.0",
+        "id": "m4rk.m4rkviperv5",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "M4rk",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/m4rk.m4rkviperv5.packgen.zip"
+      },
+      {
+        "name": "Royal Kludge R75",
+        "id": "m5pon4ik.royal-kludge-r75",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "M5Pon4ik",
+            "gdAccountID": 32428893,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/m5pon4ik.royal-kludge-r75.packgen.zip"
+      },
+      {
+        "name": "Model F77",
+        "id": "maddiemewmews.model-f77",
+        "version": 2,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "MaddieMewmews",
+            "gdAccountID": 19292937,
+            "type": "Main"
+          }
+        ],
+        "description": "Model F Labs Model F77 Reproduction buckling spring key click sounds",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/maddiemewmews.model-f77.packgen.zip"
+      },
+      {
+        "name": "Logitech MX Anywhere 2S",
+        "id": "main.logitech-mx-anywhere-2s",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Main",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/main.logitech-mx-anywhere-2s.packgen.zip"
+      },
+      {
+        "name": "Wooting 60HE",
+        "id": "markiethecatlover.wooting-60he",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "markiethecatlover",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/markiethecatlover.wooting-60he.packgen.zip"
+      },
+      {
+        "name": "Wooting UwU",
+        "id": "markiethecatlover.wooting-uwu",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "MarkieTheCatLover",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/markiethecatlover.wooting-uwu.packgen.zip"
+      },
+      {
+        "name": "Montys-Clicks",
+        "id": "montypie.montys-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "MontyPie",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/montypie.montys-clicks.packgen.zip"
+      },
+      {
+        "name": "Balam Rush Hero",
+        "id": "movistar.balam-rush-hero",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Movistar",
+            "gdAccountID": 30159959,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/movistar.balam-rush-hero.packgen.zip"
+      },
+      {
+        "name": "MrZariis Sayo O3C",
+        "id": "mrzarii.mrzariis-sayo-o3c",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "MrZarii",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/mrzarii.mrzariis-sayo-o3c.packgen.zip"
+      },
+      {
+        "name": "MrZariis TOKB T68 Up Arrow",
+        "id": "mrzarii.mrzariis-tokb-t68-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "MrZarii",
+            "type": "Main"
+          }
+        ],
+        "description": "TOKB T68 Keyboard Up arrow From MrZarii",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/mrzarii.mrzariis-tokb-t68-up-arrow.packgen.zip"
+      },
+      {
+        "name": "DEXP Rapier UP",
+        "id": "murzik.dexp-rapier-up",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "MurZik",
+            "gdAccountID": 16151003,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/murzik.dexp-rapier-up.packgen.zip"
+      },
+      {
+        "name": "DEXP Rapier W",
+        "id": "murzikmrt.dexp-rapier-w",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "MurZikMRT",
+            "gdAccountID": 16151003,
+            "type": "Main"
+          }
+        ],
+        "description": "the sound of the \"W\" key, is someone playing it besides me?",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/murzikmrt.dexp-rapier-w.packgen.zip"
+      },
+      {
+        "name": "Murzya pack",
+        "id": "murzikmrt.murzya-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "MurzikMRT",
+            "gdAccountID": 16151003,
+            "type": "Main"
+          }
+        ],
+        "description": "Made, I think, pleasantly for the ears",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/murzikmrt.murzya-pack.packgen.zip"
+      },
+      {
+        "name": "Klick mishi",
+        "id": "ne-znay.klick-mishi",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Ne znay",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/ne-znay.klick-mishi.packgen.zip"
+      },
+      {
+        "name": "Neiro",
+        "id": "neiro.clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Neiro",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/neiro.clicks.packgen.zip"
+      },
+      {
+        "name": "Exens SayoDevice O3C",
+        "id": "neiro.exens-sayodevice-o3c",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Neiro",
+            "gdAccountID": 5316754,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/neiro.exens-sayodevice-o3c.packgen.zip"
+      },
+      {
+        "name": "Neiro Click Pack",
+        "id": "neiro.neiro-click-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Neiro",
+            "gdAccountID": 5316754,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/neiro.neiro-click-pack.packgen.zip"
+      },
+      {
+        "name": "Hator keyboard arrows click",
+        "id": "nemcefilik.hator-keyboard-arrows-click",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Nemcefilik",
+            "gdAccountID": 32968549,
+            "type": "Main"
+          }
+        ],
+        "description": "arrows clicks from hator rockfall mech tkl2",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/nemcefilik.hator-keyboard-arrows-click.packgen.zip"
+      },
+      {
+        "name": "NexusGD",
+        "id": "nexusgd.nexusgd",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NexusGD",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nexusgd.nexusgd.packgen.zip"
+      },
+      {
+        "name": "Msterbran",
+        "id": "nhay.msterbran",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Nhay",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nhay.msterbran.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss G502",
+        "id": "nicnicboss.nicnicboss-g502",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-g502.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss Logitech G502 V2",
+        "id": "nicnicboss.nicnicboss-logitech-g502-v2",
+        "version": 2,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "description": "remake of nicnicboss g502!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-logitech-g502-v2.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss Logitech G-Pro x Superlight",
+        "id": "nicnicboss.nicnicboss-logitech-g-pro-x-superlight",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-logitech-g-pro-x-superlight.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss Razer Basilisk V3",
+        "id": "nicnicboss.nicnicboss-razer-basilisk-v3",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-razer-basilisk-v3.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss SayoDevice",
+        "id": "nicnicboss.nicnicboss-sayo",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "description": "An unexpectedly large SayoDevice clickpack by NicNicBoss (on ZCB server). 70 sounds in total cut by Andarian (me) on mobile.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-sayo.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss SayoDevice no deskmat Remake",
+        "id": "nicnicboss.nicnicboss-sayodevice-no-deskmat-remake",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "description": "remake of the \"NicNicBoss SayoDevice\"!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-sayodevice-no-deskmat-remake.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss SayoDevice no deskmat V3",
+        "id": "nicnicboss.nicnicboss-sayodevice-no-deskmat-v3",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "description": "v3 version (with zero noise but less sounds) by @nicnicboss on ZCB server.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-sayodevice-no-deskmat-v3.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss SayoDevice V2",
+        "id": "nicnicboss.nicnicboss-sayodevice-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-sayodevice-v2.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss Up Arrow Pack",
+        "id": "nicnicboss.nicnicboss-up-arrow-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "description": "requested and made by NicNicBoss, cut by Andarian (on ZCB server)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-up-arrow-pack.packgen.zip"
+      },
+      {
+        "name": "NicNicBoss Up Arrow Pack V2",
+        "id": "nicnicboss.nicnicboss-up-arrow-pack-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NicNicBoss",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nicnicboss.nicnicboss-up-arrow-pack-v2.packgen.zip"
+      },
+      {
+        "name": "Questionable Mouse",
+        "id": "nobody.questionable-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "gigaboy99",
+            "gdAccountID": 29450530,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nobody.questionable-mouse.packgen.zip"
+      },
+      {
+        "name": "Norfolk's Bloody A70 Click Pack",
+        "id": "norfolk.norfolks-bloody-a70x-clickpack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Norfolk",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/norfolk.norfolks-bloody-a70x-clickpack.packgen.zip"
+      },
+      {
+        "name": "Microsoft Mouse",
+        "id": "notusefulgd.microsoft-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "NotUsefulGD",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/notusefulgd.microsoft-mouse.packgen.zip"
+      },
+      {
+        "name": "npesta",
+        "id": "npesta.clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "npesta",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/npesta.clicks.packgen.zip"
+      },
+      {
+        "name": "Akko Ocean Blue switches",
+        "id": "nywall.akko-ocean-blue-switches",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "description": "Akko Ocean Blue tactile switches (fwoceanblues) click sounds. Clicks recorded by G4b1, cut and hosted by nywall.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywall.akko-ocean-blue-switches.packgen.zip"
+      },
+      {
+        "name": "Blueswitch",
+        "id": "nywall.blueswitch",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "description": "very cheap dexp mechanical keyboard that has very loud blue switches",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywall.blueswitch.packgen.zip"
+      },
+      {
+        "name": "Blueswitch V2",
+        "id": "nywall.blueswitch-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "description": "Clicks recorded and cut by nywall. V2/Remake version of the blueswitch (dexp blazing pro keyboard).",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywall.blueswitch-v2.packgen.zip"
+      },
+      {
+        "name": "G502",
+        "id": "nywall.fwg502",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywall.fwg502.packgen.zip"
+      },
+      {
+        "name": "kyoukiXnywalSayoClickpack",
+        "id": "nywall.kyoukixnywalsayoclickpack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "description": "Clickpack recorded by Kyouki, cut and hosted by nywall. Updated by Andarian.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywall.kyoukixnywalsayoclickpack.packgen.zip"
+      },
+      {
+        "name": "Microsoft Wired Keyboard",
+        "id": "nywall.microsoft-wired-keyboard",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "description": "microsoft wired keyboard from nywall, the clickpack god himself.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywall.microsoft-wired-keyboard.packgen.zip"
+      },
+      {
+        "name": "nywalls Bloody AL90 Mouse",
+        "id": "nywall.nywalls-bloody-al90-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywall.nywalls-bloody-al90-mouse.packgen.zip"
+      },
+      {
+        "name": "Royal Kludge R75 Up Arrow",
+        "id": "nywall.royal-kludge-r75-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "description": "a very nice sound of a royal kludge.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywall.royal-kludge-r75-up-arrow.packgen.zip"
+      },
+      {
+        "name": "Zoe Keyboard (whatclick)",
+        "id": "nywall.whatclick",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywall",
+            "type": "Main"
+          }
+        ],
+        "description": "whatclick (aka Zoe's or Simon's keyboard). Hosted and cut by nywall, updated by Andarian.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywall.whatclick.packgen.zip"
+      },
+      {
+        "name": "Akko Keyboard",
+        "id": "nywalll.akko-keyboard",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "nywalll",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywalll.akko-keyboard.packgen.zip"
+      },
+      {
+        "name": "Nice Clicks",
+        "id": "nywalll.nice-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Nywalll",
+            "gdAccountID": 90575325,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/nywalll.nice-clicks.packgen.zip"
+      },
+      {
+        "name": "adf-g203",
+        "id": "oli.adf-g203",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.adf-g203.packgen.zip"
+      },
+      {
+        "name": "adf-sayo",
+        "id": "oli.adf-sayo",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli",
+            "type": "Main"
+          }
+        ],
+        "description": "The SayoDevice that oli (adf) is using with the Outemu Pink Magnetic Switches.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.adf-sayo.packgen.zip"
+      },
+      {
+        "name": "adf-sayo no deskmat",
+        "id": "oli.adf-sayo-no-deskmat",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli",
+            "type": "Main"
+          }
+        ],
+        "description": "The SayoDevice that oli (adf) is using but he forgot to put on the deskmat while he was recording the clicks. Clickpack inspired by Andarian (me) especially!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.adf-sayo-no-deskmat.packgen.zip"
+      },
+      {
+        "name": "adf-sayo V2",
+        "id": "oli.adf-sayo-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli",
+            "type": "Main"
+          }
+        ],
+        "description": "new best clickpack in zcb. pack made by adf (oli)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.adf-sayo-v2.packgen.zip"
+      },
+      {
+        "name": "adf-sayo V3",
+        "id": "oli.adf-sayo-v3",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli",
+            "type": "Main"
+          }
+        ],
+        "description": "the best zcb clickpack yet!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.adf-sayo-v3.packgen.zip"
+      },
+      {
+        "name": "adf-ViperMini",
+        "id": "oli.adf-vipermini",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.adf-vipermini.packgen.zip"
+      },
+      {
+        "name": "asayo",
+        "id": "oli.asayo",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.asayo.packgen.zip"
+      },
+      {
+        "name": "Razer Huntsman Black Analog Switches",
+        "id": "oli.razer-huntsman-black-analog-switches",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.razer-huntsman-black-analog-switches.packgen.zip"
+      },
+      {
+        "name": "Razer Huntsman Mini",
+        "id": "oli.razer-huntsman-mini",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli",
+            "type": "Main"
+          }
+        ],
+        "description": "Razer Huntsman Mini keyboard with the Black MX switches. Pack made by oli, cut by oli.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.razer-huntsman-mini.packgen.zip"
+      },
+      {
+        "name": "Rewarny Up Arrow",
+        "id": "oli.rewarny-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "oli (Rewarny)",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/oli.rewarny-up-arrow.packgen.zip"
+      },
+      {
+        "name": "Paqoe Keyboard",
+        "id": "paqoe.paqoe-keyboard",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Paqoe",
+            "gdAccountID": 5870542,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/paqoe.paqoe-keyboard.packgen.zip"
+      },
+      {
+        "name": "Paqoe New mouse",
+        "id": "paqoe.paqoe-new-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Paqoe",
+            "gdAccountID": 5870542,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/paqoe.paqoe-new-mouse.packgen.zip"
+      },
+      {
+        "name": "Pauls Wooting Clicks V2",
+        "id": "paulaction.pauls-wooting-clicks-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "PaulAction",
+            "gdAccountID": 37627187,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/paulaction.pauls-wooting-clicks-v2.packgen.zip"
+      },
+      {
+        "name": "osu! Hit Sound",
+        "id": "peppy.osuhit",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "peppy (Dean Herbert)",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/peppy.osuhit.packgen.zip"
+      },
+      {
+        "name": "Piano key",
+        "id": "percatp.piano-key",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Percatp",
+            "gdAccountID": 28267065,
+            "type": "Main"
+          }
+        ],
+        "description": "Make music. Made this just for fun",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/percatp.piano-key.packgen.zip"
+      },
+      {
+        "name": "Glorious Model O",
+        "id": "platten.glorious-model-o",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Platten",
+            "gdAccountID": 26668684,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/platten.glorious-model-o.packgen.zip"
+      },
+      {
+        "name": "Sayodevice Jade Switches",
+        "id": "platten.sayodevice-jade-switches",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Platten",
+            "gdAccountID": 26668684,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/platten.sayodevice-jade-switches.packgen.zip"
+      },
+      {
+        "name": "RazerMini",
+        "id": "proojw123.razermini",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "proojw123",
+            "gdAccountID": 111053,
+            "type": "Main"
+          }
+        ],
+        "description": "RazerViperMini click, simple and good for use",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/proojw123.razermini.packgen.zip"
+      },
+      {
+        "name": "Puckl Sayodevice O3C V3",
+        "id": "puckl.puckl-sayodevice-o3c-v3",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Puckl",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/puckl.puckl-sayodevice-o3c-v3.packgen.zip"
+      },
+      {
+        "name": "PureL’s Up Arrow",
+        "id": "purel.purels-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "PureL",
+            "type": "Main"
+          }
+        ],
+        "description": "Thank you for this awesome opportunity PureL :)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/purel.purels-up-arrow.packgen.zip"
+      },
+      {
+        "name": "Roccat kone pro mouse sound",
+        "id": "qewel.roccat-kone-pro-mouse-sound",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "qewel",
+            "gdAccountID": 33375352,
+            "type": "Main"
+          }
+        ],
+        "description": "just sound of my mouse",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/qewel.roccat-kone-pro-mouse-sound.packgen.zip"
+      },
+      {
+        "name": "Epomaker RT100 Spacebar",
+        "id": "quiriuz.epomaker-rt100-spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Quiriuz",
+            "gdAccountID": 24158035,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/quiriuz.epomaker-rt100-spacebar.packgen.zip"
+      },
+      {
+        "name": "RaspSayoV2 Enhanced",
+        "id": "rasp.raspsayov2-enhanced",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Rasp",
+            "type": "Main"
+          }
+        ],
+        "description": "The Rasp's SayoDevice enhanced click pack with the Gateron Jade magnetic switches. It's one of the best clickpacks in ZCB in the past.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/rasp.raspsayov2-enhanced.packgen.zip"
+      },
+      {
+        "name": "Rokrs Razer BlackWidow V4 Pro",
+        "id": "rokr.rokrs-razer-blackwidow-v4-pro",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Rokr",
+            "type": "Main"
+          }
+        ],
+        "description": "Rokrs Razer BlackWidow V4 Pro With Green Switches",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/rokr.rokrs-razer-blackwidow-v4-pro.packgen.zip"
+      },
+      {
+        "name": "Rokrs Sayodevice O3C",
+        "id": "rokr.rokrs-sayodevice-o3c",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Rokr",
+            "type": "Main"
+          }
+        ],
+        "description": "Sayo Device O3C With Only Changed Key Kaps From A Razer BlackWiddow V4",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/rokr.rokrs-sayodevice-o3c.packgen.zip"
+      },
+      {
+        "name": "Pro X Superlight 2 DEX",
+        "id": "ryzvon.pro-x-superlight-2-dex",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Ryzvon",
+            "gdAccountID": 42231145,
+            "type": "Main"
+          }
+        ],
+        "description": "Recorded the clicks directly from my Superlight 2 DEX. It uses those LIGHTFORCE hybrid switches, so the sound is pretty sharp and tactile. Audio is cleaned up, no background noise.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/ryzvon.pro-x-superlight-2-dex.packgen.zip"
+      },
+      {
+        "name": "Ardor Gaming Phantom Pro V2",
+        "id": "sakatnex.ardor-gaming-phantom-pro-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Sakatnex",
+            "gdAccountID": 33529679,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/sakatnex.ardor-gaming-phantom-pro-v2.packgen.zip"
+      },
+      {
+        "name": "Sdslayer Click Pack",
+        "id": "sdslayer.sdslayer-click-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Sdslayer",
+            "gdAccountID": 199031,
+            "type": "Main"
+          }
+        ],
+        "description": "The up arrow of SDslayer's keyboard. Recorded by SDslayer for the click sounds index and cut by click sounds' creator, Beat.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/sdslayer.sdslayer-click-pack.packgen.zip"
+      },
+      {
+        "name": "Secants Mouse Click",
+        "id": "secantgd.secants-mouse-click",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "SecantGD",
+            "type": "Main"
+          }
+        ],
+        "description": "I used a mouse I had lying around at our home to make this clickpack",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/secantgd.secants-mouse-click.packgen.zip"
+      },
+      {
+        "name": "g502xplus",
+        "id": "sjunlee.g502xplus",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "sjunlee",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/sjunlee.g502xplus.packgen.zip"
+      },
+      {
+        "name": "Sjunlee Clicks V5",
+        "id": "sjunlee.sjunlee-clicks-v5",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "sjunlee",
+            "type": "Main"
+          }
+        ],
+        "description": "sjunleev5 clicks!! from his popular pplllife w/clicks showcase but better btw!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/sjunlee.sjunlee-clicks-v5.packgen.zip"
+      },
+      {
+        "name": "SayoDevice Lekker L45",
+        "id": "sne4ken.sayodevice-lekker-l45",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "sne4ken",
+            "type": "Main"
+          }
+        ],
+        "description": "SayoDevice 03C v2 with Lekker L45 switches.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/sne4ken.sayodevice-lekker-l45.packgen.zip"
+      },
+      {
+        "name": "Optical T2 Mouse",
+        "id": "soapy.optical-t2-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Soapy",
+            "type": "Main"
+          }
+        ],
+        "description": "My optical mouse!",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/soapy.optical-t2-mouse.packgen.zip"
+      },
+      {
+        "name": "Soapy up arrow",
+        "id": "soapy.soapy-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Soapy",
+            "type": "Main"
+          }
+        ],
+        "description": "Zornwee! (Ts sounds kinda buns imo but hope you like this pack)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/soapy.soapy-up-arrow.packgen.zip"
+      },
+      {
+        "name": "sayolol",
+        "id": "somerandomperson.sayolol",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "somerandomperson",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/somerandomperson.sayolol.packgen.zip"
+      },
+      {
+        "name": "Gran Turismo 7",
+        "id": "sony.gran-turismo-7",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Sony",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/sony.gran-turismo-7.packgen.zip"
+      },
+      {
+        "name": "SpaceUK",
+        "id": "spaceuk.clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "SpaceUK",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/spaceuk.clicks.packgen.zip"
+      },
+      {
+        "name": "G203",
+        "id": "straybomb.g203",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "straybomb",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/straybomb.g203.packgen.zip"
+      },
+      {
+        "name": "G402",
+        "id": "straybomb.g402",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "straybomb",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/straybomb.g402.packgen.zip"
+      },
+      {
+        "name": "Razer Blackwidow Keyboard",
+        "id": "straybomb.razer-blackwidow-keyboard",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "straybomb",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/straybomb.razer-blackwidow-keyboard.packgen.zip"
+      },
+      {
+        "name": "Sayo Click pack V4",
+        "id": "surge.sayo-click-pack-v4",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Surge",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/surge.sayo-click-pack-v4.packgen.zip"
+      },
+      {
+        "name": "Laps Bloody A60",
+        "id": "sushilaps.laps-bloody-a60",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "sushilaps",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/sushilaps.laps-bloody-a60.packgen.zip"
+      },
+      {
+        "name": "Laps Bloody A60 Remake",
+        "id": "sushilaps.laps-bloody-a60-remake",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "sushilaps",
+            "type": "Main"
+          }
+        ],
+        "description": "the remake of the legendary Laps A60 clickpack (on ZCB). clicks made and cut by @sushilaps, fixed (increased volume and fixed volume of the sounds being too low). by @andarianwx.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/sushilaps.laps-bloody-a60-remake.packgen.zip"
+      },
+      {
+        "name": "Laps Bloody Mouse V7",
+        "id": "sushilaps.laps-bloody-mouse-v7",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "sushilaps",
+            "type": "Main"
+          }
+        ],
+        "description": "First Laps clickpack after two years! Biggest comeback ever in ZCB.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/sushilaps.laps-bloody-mouse-v7.packgen.zip"
+      },
+      {
+        "name": "Laps Up Arrow",
+        "id": "sushilaps.laps-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "sushilaps",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/sushilaps.laps-up-arrow.packgen.zip"
+      },
+      {
+        "name": "Viper 8K but Sounds different",
+        "id": "svenwastaken.viper-8k-but-sounds-different",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "SvenWasTaken",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/svenwastaken.viper-8k-but-sounds-different.packgen.zip"
+      },
+      {
+        "name": "Faze Clicks",
+        "id": "swim1x.faze",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "swim1x",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/swim1x.faze.packgen.zip"
+      },
+      {
+        "name": "Noel click",
+        "id": "tbmblueflame.noel-click",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "TBMBlueflame",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/tbmblueflame.noel-click.packgen.zip"
+      },
+      {
+        "name": "TheGGx SayoDevice 03C",
+        "id": "theggx.theggx-sayodevice-03c",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "TheGGx",
+            "gdAccountID": 140602803,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/theggx.theggx-sayodevice-03c.packgen.zip"
+      },
+      {
+        "name": "Corsair K70 Up Arrow",
+        "id": "therealadbi.corsair-k70-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "adbi",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/therealadbi.corsair-k70-up-arrow.packgen.zip"
+      },
+      {
+        "name": "MCHOSE Ace 60 Pro Spacebar",
+        "id": "therealbengkoy.mchose-ace-60-pro-spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "THEREALBENGKOY",
+            "gdAccountID": 34632587,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/therealbengkoy.mchose-ace-60-pro-spacebar.packgen.zip"
+      },
+      {
+        "name": "PS4 R1 Button Controller Sound",
+        "id": "therealbengkoy.ps4-r1-button-controller-sound",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "therealbengkoy",
+            "gdAccountID": 34632587,
+            "type": "Main"
+          }
+        ],
+        "description": "This is the click noise of the R1 button on my PS4 Controller.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/therealbengkoy.ps4-r1-button-controller-sound.packgen.zip"
+      },
+      {
+        "name": "tobyn rog mouse",
+        "id": "tobyn.tobyn-rog-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "tobyn",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/tobyn.tobyn-rog-mouse.packgen.zip"
+      },
+      {
+        "name": "Trick Clicks",
+        "id": "trick.trick-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Trick",
+            "type": "Main"
+          },
+          {
+            "name": "StreetyYT",
+            "type": "Provider"
+          }
+        ],
+        "description": "Sounds from the video \"[VERIFYING] Aeternus 79-100 + 71-93 (WR)\", from Tricks channel",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/trick.trick-clicks.packgen.zip"
+      },
+      {
+        "name": "Trikehards controller click pack V2",
+        "id": "trikehard.trikehards-controller-click-pack-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "trikehard",
+            "gdAccountID": 13926343,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/trikehard.trikehards-controller-click-pack-v2.packgen.zip"
+      },
+      {
+        "name": "TrusTa (Player)",
+        "id": "trusta.clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "TrusTa",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/trusta.clicks.packgen.zip"
+      },
+      {
+        "name": "Aula 0 key",
+        "id": "unami.aula-0-key",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unami",
+            "type": "Main"
+          }
+        ],
+        "description": "AULLAAAA",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unami.aula-0-key.packgen.zip"
+      },
+      {
+        "name": "Lus Clicks",
+        "id": "unami.lus-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unami",
+            "type": "Main"
+          }
+        ],
+        "description": "Keyboard: Nano 68 Pro",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unami.lus-clicks.packgen.zip"
+      },
+      {
+        "name": "Unami sayo V2",
+        "id": "unami.unami-sayo-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unami",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unami.unami-sayo-v2.packgen.zip"
+      },
+      {
+        "name": "Up arrow v2",
+        "id": "unami.up-arrow-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unami",
+            "type": "Main"
+          }
+        ],
+        "description": "Up arrow",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unami.up-arrow-v2.packgen.zip"
+      },
+      {
+        "name": "Alloy Fps Pro UpArrow",
+        "id": "unknown.alloy-fps-pro-uparrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.alloy-fps-pro-uparrow.packgen.zip"
+      },
+      {
+        "name": "cherrymx linear",
+        "id": "unknown.cherrymx-linear",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "unknown",
+            "gdAccountID": 39709158,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.cherrymx-linear.packgen.zip"
+      },
+      {
+        "name": "Click 3",
+        "id": "unknown.click3",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.click3.packgen.zip"
+      },
+      {
+        "name": "Click 1",
+        "id": "unknown.click-1",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.click-1.packgen.zip"
+      },
+      {
+        "name": "Click 2",
+        "id": "unknown.click-2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.click-2.packgen.zip"
+      },
+      {
+        "name": "Click Release 1",
+        "id": "unknown.click-release-1",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.click-release-1.packgen.zip"
+      },
+      {
+        "name": "Click Release 2",
+        "id": "unknown.click-release-2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.click-release-2.packgen.zip"
+      },
+      {
+        "name": "Gazonk",
+        "id": "unknown.gazonk",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.gazonk.packgen.zip"
+      },
+      {
+        "name": "Logitech - G102",
+        "id": "unknown.logitech---g102",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.logitech---g102.packgen.zip"
+      },
+      {
+        "name": "Logitech G502 Hero",
+        "id": "unknown.logitech-g502-hero",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.logitech-g502-hero.packgen.zip"
+      },
+      {
+        "name": "Metronome",
+        "id": "unknown.metronome",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.metronome.packgen.zip"
+      },
+      {
+        "name": "Mouse Click 6",
+        "id": "unknown.mouse-click-6",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.mouse-click-6.packgen.zip"
+      },
+      {
+        "name": "Mouse Click 7",
+        "id": "unknown.mouse-click-7",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.mouse-click-7.packgen.zip"
+      },
+      {
+        "name": "Pacitys",
+        "id": "unknown.pacitys",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.pacitys.packgen.zip"
+      },
+      {
+        "name": "R75",
+        "id": "unknown.r75",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.r75.packgen.zip"
+      },
+      {
+        "name": "Razer Basilisk V3",
+        "id": "unknown.razer-basilisk-v3",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.razer-basilisk-v3.packgen.zip"
+      },
+      {
+        "name": "Sayo Device",
+        "id": "unknown.sayo-device",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.sayo-device.packgen.zip"
+      },
+      {
+        "name": "sayodevice idk",
+        "id": "unknown.sayodevice-idk",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "description": "a very cool sayodevice click sound",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.sayodevice-idk.packgen.zip"
+      },
+      {
+        "name": "Screen Tap 1",
+        "id": "unknown.screen-tap-1",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.screen-tap-1.packgen.zip"
+      },
+      {
+        "name": "Soft Keyboard",
+        "id": "unknown.soft-keyboard",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "gdAccountID": 30519670,
+            "type": "Main"
+          }
+        ],
+        "description": "very softttt",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.soft-keyboard.packgen.zip"
+      },
+      {
+        "name": "Space Bar 1",
+        "id": "unknown.space-bar-1",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.space-bar-1.packgen.zip"
+      },
+      {
+        "name": "Space Bar 2",
+        "id": "unknown.space-bar-2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.space-bar-2.packgen.zip"
+      },
+      {
+        "name": "Up Arrow 1",
+        "id": "unknown.up-arrow-1",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.up-arrow-1.packgen.zip"
+      },
+      {
+        "name": "Up Arrow 2",
+        "id": "unknown.up-arrow-2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.up-arrow-2.packgen.zip"
+      },
+      {
+        "name": "Up Arrow 3",
+        "id": "unknown.up-arrow-3",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.up-arrow-3.packgen.zip"
+      },
+      {
+        "name": "Up Arrow 4",
+        "id": "unknown.up-arrow-4",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.up-arrow-4.packgen.zip"
+      },
+      {
+        "name": "Up Arrow 5",
+        "id": "unknown.up-arrow-5",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/unknown.up-arrow-5.packgen.zip"
+      },
+      {
+        "name": "Viper 8K",
+        "id": "unknown.viper-8k",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.viper-8k.packgen.zip"
+      },
+      {
+        "name": "Viper Mouse",
+        "id": "unknown.viper-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.viper-mouse.packgen.zip"
+      },
+      {
+        "name": "viperpack_v2_5",
+        "id": "unknown.viperpack_v2_5",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.viperpack_v2_5.packgen.zip"
+      },
+      {
+        "name": "Wooting 80HE Spacebar",
+        "id": "unknown.wooting-80he-spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "description": "Bricky spacebar of the Wooting 80HE.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.wooting-80he-spacebar.packgen.zip"
+      },
+      {
+        "name": "Wooting 80HE Up Arrow",
+        "id": "unknown.wooting-80he-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Unknown",
+            "type": "Main"
+          }
+        ],
+        "description": "The up arrow of Wooting 80HE keyboard. Clicks made by a random person on ZCB server then he deleted his account and messages, cut by Andarian (me)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/unknown.wooting-80he-up-arrow.packgen.zip"
+      },
+      {
+        "name": "uyla ctrl",
+        "id": "uyla.uyla-ctrl",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "uyla",
+            "type": "Main"
+          }
+        ],
+        "description": "\"uyla ctrl\" another wooting 80he clickpack as per usual - the specifications of my wooting - PBR ABS Plastic Case - Double Shot PBT Keycaps - Lekker V2 L60 Linear Switches - pros and cons of my clickpack - pros - performs well in spams in my opinion - one of my better sounding / higher quality clickpacks - cons - i think it sounds quite similar other clickpacks ive made in the past - some of the hardclicks are way too loud / strong - lmk about any other issues regarding the clickpack so i can (maybe) fix it",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/uyla.uyla-ctrl.packgen.zip"
+      },
+      {
+        "name": "Uyla Spam",
+        "id": "uyla.uyla-spam",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Uyla",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/uyla.uyla-spam.packgen.zip"
+      },
+      {
+        "name": "TV Controller Click",
+        "id": "verdantis.tv-controller-click",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Verdantis",
+            "gdAccountID": 23742621,
+            "type": "Main"
+          }
+        ],
+        "description": "A good click made entirely from the back of a TV remote! No release sound because it sounds too quiet.",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/verdantis.tv-controller-click.packgen.zip"
+      },
+      {
+        "name": "Viper's Spacebar",
+        "id": "viper.spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Viper",
+            "gdAccountID": 14284530,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/viper.spacebar.packgen.zip"
+      },
+      {
+        "name": "Vladuwka12 Spacebar",
+        "id": "vladuwka12.spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Vladuwka",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/vladuwka12.spacebar.packgen.zip"
+      },
+      {
+        "name": "Hathor Orange Switches",
+        "id": "vornex.hathor-orange-switches",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Vornex",
+            "gdAccountID": 32054372,
+            "type": "Main"
+          }
+        ],
+        "description": "moderator note: this pack is amazing",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/vornex.hathor-orange-switches.packgen.zip"
+      },
+      {
+        "name": "Vortrox Click Pack",
+        "id": "vortrox.vortrox-click-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Vortrox",
+            "gdAccountID": 3541866,
+            "type": "Main"
+          }
+        ],
+        "description": "Vortrox's SayoDevice O3C. Clicks by Vortrox, cut by Doggie.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/vortrox.vortrox-click-pack.packgen.zip"
+      },
+      {
+        "name": "Vortrox Click Pack Lite",
+        "id": "vortrox.voxtrox-click-pack-lite",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Vortrox",
+            "gdAccountID": 3541866,
+            "type": "Main"
+          }
+        ],
+        "description": "Vortrox's SayoDevice O3C. Clicks by Vortrox, cut by Doggie. A lighter version of the original pack with only normal clicks.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/vortrox.voxtrox-click-pack-lite.packgen.zip"
+      },
+      {
+        "name": "Reddragon Visnu",
+        "id": "wardh.reddragon-visnu",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Wardh",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/wardh.reddragon-visnu.packgen.zip"
+      },
+      {
+        "name": "Wardhs Akko Cream Blue spacebar",
+        "id": "wardh.wardhs-akko-cream-blue-spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Wardh",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/wardh.wardhs-akko-cream-blue-spacebar.packgen.zip"
+      },
+      {
+        "name": "Wardhs G502",
+        "id": "wardh.wardhs-g502",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Wardh",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/wardh.wardhs-g502.packgen.zip"
+      },
+      {
+        "name": "Wardhs Reddragon Keyboard Blueswitch",
+        "id": "wardh.wardhs-reddragon-keyboard-blueswitch",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Wardh",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/wardh.wardhs-reddragon-keyboard-blueswitch.packgen.zip"
+      },
+      {
+        "name": "Average Mouse Click",
+        "id": "whimsyy.average-mouse-click",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Whimsyy",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/whimsyy.average-mouse-click.packgen.zip"
+      },
+      {
+        "name": "Whizkid05 Click Pack",
+        "id": "whizkid05.whizkid05-click-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Whizkid05",
+            "gdAccountID": 3822295,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/whizkid05.whizkid05-click-pack.packgen.zip"
+      },
+      {
+        "name": "WPopoff Clicks",
+        "id": "wpopoff.wpopoff-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "WPopoff",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/wpopoff.wpopoff-clicks.packgen.zip"
+      },
+      {
+        "name": "WPopoff November 2026",
+        "id": "wpopoff.wpopoff-november-2026",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "WPopoff",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/wpopoff.wpopoff-november-2026.packgen.zip"
+      },
+      {
+        "name": "Cap Gun Clicks",
+        "id": "xenithael.cap-gun-clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Xenithael",
+            "gdAccountID": 15069729,
+            "type": "Main"
+          }
+        ],
+        "description": "Click sounds from a cap gun. 5 click sounds, 5 release sounds.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/xenithael.cap-gun-clicks.packgen.zip"
+      },
+      {
+        "name": "Xer0s Blackwidow V3 up arrow",
+        "id": "xer0.xer0s-blackwidow-v3-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Xer0",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/xer0.xer0s-blackwidow-v3-up-arrow.packgen.zip"
+      },
+      {
+        "name": "Logitech G Pro x Superlight Mouse",
+        "id": "xrze.logitech-g-pro-x-superlight-mouse",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "xrze",
+            "type": "Main"
+          }
+        ],
+        "description": "this was cut by nywall and recorded by xrze. the pack was also mistakenly called \"andarianlogitech\" by nywall for some reasons.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/xrze.logitech-g-pro-x-superlight-mouse.packgen.zip"
+      },
+      {
+        "name": "Viper 8k",
+        "id": "yen.viper-8k",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "yen",
+            "gdAccountID": 27575236,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/yen.viper-8k.packgen.zip"
+      },
+      {
+        "name": "Aula Hero 68 He",
+        "id": "yesimapotato.aula-hero-68-he",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "yesimapotato",
+            "gdAccountID": null,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/yesimapotato.aula-hero-68-he.packgen.zip"
+      },
+      {
+        "name": "Aula Hero 68 He v2",
+        "id": "yesimapotato.aula-hero-68-he-v2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "yesimapotato",
+            "gdAccountID": null,
+            "type": "Main"
+          }
+        ],
+        "description": "Second version of my aula hero 68 he:)",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/yesimapotato.aula-hero-68-he-v2.packgen.zip"
+      },
+      {
+        "name": "yesimapotatos awful keyboard spacebar",
+        "id": "yesimapotato.yesimapotatos-awful-keyboard-spacebar",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "yesimapotato",
+            "gdAccountID": null,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/yesimapotato.yesimapotatos-awful-keyboard-spacebar.packgen.zip"
+      },
+      {
+        "name": "yesimapotato’s awful keyboard up arrow",
+        "id": "yesimapotato.yesimapotatos-awful-keyboard-up-arrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "yesimapotato",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/yesimapotato.yesimapotatos-awful-keyboard-up-arrow.packgen.zip"
+      },
+      {
+        "name": "yesimapotato’s laptop left ctrl",
+        "id": "yesimapotato.yesimapotatos-laptop-left-ctrl",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "yesimapotato",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/yesimapotato.yesimapotatos-laptop-left-ctrl.packgen.zip"
+      },
+      {
+        "name": "yesimapotatos sayo device no deskmat",
+        "id": "yesimapotato.yesimapotatos-sayo-device-no-deskmat",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "yesimapotato",
+            "gdAccountID": null,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/yesimapotato.yesimapotatos-sayo-device-no-deskmat.packgen.zip"
+      },
+      {
+        "name": "Zeroniums Keyboard",
+        "id": "zeronium.zeroniums-keyboard",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Zeronium",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zeronium.zeroniums-keyboard.packgen.zip"
+      },
+      {
+        "name": "zfxnts G502 Hero",
+        "id": "zfxnt.zfxnts-g502-hero",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "zfxnt",
+            "gdAccountID": 140120269,
+            "type": "Main"
+          }
+        ],
+        "description": "i was bored lmao",
+        "folders": [
+          "Clicks"
+        ],
+        "file": "Packs/zfxnt.zfxnts-g502-hero.packgen.zip"
+      },
+      {
+        "name": "Zikos UpArrow",
+        "id": "ziko.zikos-uparrow",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Ziko",
+            "type": "Main"
+          }
+        ],
+        "description": "Zikos Up Arrow clicks",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/ziko.zikos-uparrow.packgen.zip"
+      },
+      {
+        "name": "Zoink",
+        "id": "zoink.clicks",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Zoink",
+            "gdAccountID": 14273934,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zoink.clicks.packgen.zip"
+      },
+      {
+        "name": "Zoink 2",
+        "id": "zoink.clicks2",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Zoink",
+            "gdAccountID": 14273934,
+            "type": "Main"
+          },
+          {
+            "name": "zikuugmd",
+            "type": "Provider"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zoink.clicks2.packgen.zip"
+      },
+      {
+        "name": "Zoink Click Pack",
+        "id": "zoink.zoink-click-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Zoink",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zoink.zoink-click-pack.packgen.zip"
+      },
+      {
+        "name": "Zoink Clicks 2023",
+        "id": "zoink.zoink-clicks-1e",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Zoink",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zoink.zoink-clicks-1e.packgen.zip"
+      },
+      {
+        "name": "Zoink newest",
+        "id": "zoink.zoink-newest",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Zoink",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zoink.zoink-newest.packgen.zip"
+      },
+      {
+        "name": "Zoink's Wooting 80HE",
+        "id": "zoink.zoinks-wooting-80he",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "Zoink",
+            "gdAccountID": 14273934,
+            "type": "Main"
+          }
+        ],
+        "description": "The new May 2025 clickpack of Zoink's new keyboard by the legend himself. Pack made by Zoink, cut by Andarian (me) and uploaded by Zicedcube (GitHub). I fixed the packgen file too.",
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zoink.zoinks-wooting-80he.packgen.zip"
+      },
+      {
+        "name": "Zortes ZA Wooting 80HE",
+        "id": "zorte.zortes-za-wooting-80he",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "zorte",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zorte.zortes-za-wooting-80he.packgen.zip"
+      },
+      {
+        "name": "Razer DeathAdder Elite",
+        "id": "zwild.razer-deathadder-elite",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "zWild",
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zwild.razer-deathadder-elite.packgen.zip"
+      },
+      {
+        "name": "zxsetj up arrow pack",
+        "id": "zxsetj.zxsetj-up-arrow-pack",
+        "version": 1,
+        "type": "Useful",
+        "authors": [
+          {
+            "name": "zxsetj",
+            "gdAccountID": 31335670,
+            "type": "Main"
+          }
+        ],
+        "folders": [
+          "Clicks",
+          "Releases"
+        ],
+        "file": "Packs/zxsetj.zxsetj-up-arrow-pack.packgen.zip"
+      }
+    ]
+  },
+  "Bundles": {
+    "meme": {
+      "file": "Bundles/meme.packgen-bundle.zip",
+      "packs": [
+        "activision.hit-marker-cod",
+        "alanwalker.spectre",
+        "alguienengdxd.my-spacebar",
+        "ballball.bonk",
+        "brawl-stars.starr-drop",
+        "chickenstrip720.c-q-cumber",
+        "coop.cardoorslam",
+        "coop.deskhit",
+        "discord.ping",
+        "fluffyzeo.goofypack",
+        "gdiefer.windows-xp-bootup",
+        "george-thorogood.bad-to-the-bone",
+        "kingsammelot.kingsammelot-boing",
+        "klyric.russiangyat",
+        "koraii.congregation",
+        "mdk.dash",
+        "microsoft.critical-stop",
+        "microsoft.user-account-control",
+        "microsoft.win-usb",
+        "microsoft.windows-7-ding",
+        "minecraftweed.gfmeowpack",
+        "murzikmrt.pukanya",
+        "mystman12.baldis-basics-door",
+        "npesta.ohmygod",
+        "promi3ls.fahhhhh",
+        "riot.swag",
+        "roblox.gravitycoil",
+        "robtop.gd-death",
+        "shadowbeatz.abyss-of-darkness-dash-orb",
+        "stormwave.fireinthehole",
+        "tacobell.bell",
+        "tada.tada",
+        "therealkeanan00.uwu",
+        "tiktok.tiktok",
+        "unknown.21-click-sound",
+        "unknown.aughhh",
+        "unknown.el-gato",
+        "unknown.hamburger",
+        "unknown.huh",
+        "unknown.metalpipe",
+        "unknown.plate",
+        "unknown.pluh",
+        "unknown.snd-mystery",
+        "unknown.soda",
+        "unknown.spongebob-bwomp",
+        "unknown.sweet-kitty-meow",
+        "unknown.wateronthehill",
+        "uproxide.awdangit",
+        "vine.boom",
+        "waterflame.bwomp",
+        "wulzy.gdcologne"
+      ]
+    },
+    "useful": {
+      "file": "Bundles/useful.packgen-bundle.zip",
+      "packs": [
+        "0pacity.0pacitys-clicks-v2",
+        "aceofspades.bloody",
+        "acer.acer-spare-mouse",
+        "alex.alexg502",
+        "alicemiku.alices-sayodevice-o3c",
+        "andarian.andarians-g502-hero",
+        "andarian.andarians-keyboard-enter-key",
+        "andarian.andarians-laptop-spacebar-v2",
+        "andarian.andarians-mobile-taps",
+        "andarian.andarians-mobile-taps-v2",
+        "andarian.andarians-sayodevice-no-deskmat",
+        "andarian.andarians-sayodevice-no-deskmat-v3",
+        "andarian.andarians-sayodevice-o3c",
+        "andarian.andarians-sayodevice-o3c-v2",
+        "andarian.andarians-spacebar",
+        "andarian.andarians-up-arrow",
+        "andarian.aula-f75-up-arrow",
+        "andarian.cheap-logitech-mouse",
+        "andarian.deepwooting-spam-version",
+        "andarian.gateron-yellow-switches",
+        "andarian.hp-elitebook-laptop-spacebar",
+        "andarian.keychron-k4-up-arrow",
+        "andarian.logitech-mx-anywhere-2s",
+        "andarian.rattly-leobog-numpad-key",
+        "andarians.andarians-sayo-v5",
+        "andarianwx.andarians-minus-key",
+        "andarianwx.andarians-sayo-device-v3",
+        "andarianwx.andarians-sayo-no-deskmat-alpha",
+        "anthony.anthonys-sayodevice-o3c-click",
+        "asyo.sayo-clicks",
+        "axi.axi-sayo-v4",
+        "ayso.ajazz-ak680max-fn-key",
+        "azurized.azurizeds-60he-pbtkeycaps",
+        "baguettegun.aula-f75-pack",
+        "bbobxd.mobile-ground-tap",
+        "beat.bubbly-pops",
+        "beat.playstation-5-dualsense-controller",
+        "beats.osu-hit-copy",
+        "big-john.big-johns-sayodevice",
+        "bitah.gmmk-pro",
+        "bitah.rk61-up-arrow",
+        "bitah.sayodevice-o3c-v2",
+        "bobobobobobobo.bo-clicks",
+        "caapie.razor-huntsman-v4",
+        "carbonatedmilk.carbonatedmilk-model-o-v2",
+        "catkgaming.cats-mouse",
+        "catkgaming.cats-sayo-v2",
+        "catkgaming.cats-sayodevice",
+        "ciganxxx.logitech-g-pro",
+        "clicksounds.default",
+        "clowdy.clowdys-aula-keyboard",
+        "crtain4.crtain4-up-arrow",
+        "cursed.clicks",
+        "cursed.cursed-clicks-2023",
+        "cut1eee.cherrymx-linear-red",
+        "cuuh.laptop-spacebar",
+        "dewbss.dewbss-wooting-80he",
+        "doggie.clicks",
+        "doggie.doggie-click-pack",
+        "doggie.doggie-clicks-december-2025",
+        "doggie.doggie-g502-hero",
+        "doggie.doggie-new-clicks-2026",
+        "doggie.doggies-newest-july-2026-clicks",
+        "exparaigon.normiepack",
+        "faazies.faazies-horrible-keyboard",
+        "fazessz.sayodevice-gateron-jade-pro",
+        "fin3k.fin3k-clickpack-2026",
+        "fluffygmd.fluffygmd-apexprotkl",
+        "fluffynator.used-logitech-g305-mouse",
+        "fluffyzeo.vxe-r1-pro-max",
+        "fluffyzeo.zeos-razer-deathadder",
+        "flushymelon.flushymelons-yunzii-x71",
+        "fredus.fredus-clicks",
+        "g4b1.g4b1-gateron-yellow-switches",
+        "glvssy.steam-deck-triggers",
+        "hilol.hilols-wooting-60-he-v2",
+        "hor1zon-gd.anker-mouse-1",
+        "ian.ians-mobile-taps",
+        "icedagger.icedaggers-keypad-0-click",
+        "idisagrreee.idisagrree-mouse-pack",
+        "imsgdo.aa-mr1d9tb",
+        "insast.redragon-k630",
+        "isaac.logitech-g413-tkl",
+        "iyaross.atk-a9-plus-2-0",
+        "iyaross.cidoo-qk100-arrow-up",
+        "justadude64.lenovo-wired-mouse---sm50f76959",
+        "kazagd.kazagds-sayo",
+        "kwoojek.kwoojeks-clicks",
+        "lawfuldmcboo.creamy-clicks",
+        "lawfuldmcboo.lawfuls-clicks",
+        "lazai.old-office-mouse",
+        "lofracotestinogd.electro-mouse",
+        "loliklee.monsgeek-fun-60-pro",
+        "lolwut.lolwut-click-pack",
+        "luke.lukes-toy-gun",
+        "lulildo.redragon-kumara-k552-2",
+        "m4rk.m4rks-clicks",
+        "m4rk.m4rks-logitech-g502",
+        "m4rk.m4rks-viper-8k",
+        "m4rk.m4rkviperv5",
+        "m5pon4ik.royal-kludge-r75",
+        "maddiemewmews.model-f77",
+        "main.logitech-mx-anywhere-2s",
+        "markiethecatlover.wooting-60he",
+        "markiethecatlover.wooting-uwu",
+        "montypie.montys-clicks",
+        "movistar.balam-rush-hero",
+        "mrzarii.mrzariis-sayo-o3c",
+        "mrzarii.mrzariis-tokb-t68-up-arrow",
+        "murzik.dexp-rapier-up",
+        "murzikmrt.dexp-rapier-w",
+        "murzikmrt.murzya-pack",
+        "ne-znay.klick-mishi",
+        "neiro.clicks",
+        "neiro.exens-sayodevice-o3c",
+        "neiro.neiro-click-pack",
+        "nemcefilik.hator-keyboard-arrows-click",
+        "nexusgd.nexusgd",
+        "nhay.msterbran",
+        "nicnicboss.nicnicboss-g502",
+        "nicnicboss.nicnicboss-logitech-g502-v2",
+        "nicnicboss.nicnicboss-logitech-g-pro-x-superlight",
+        "nicnicboss.nicnicboss-razer-basilisk-v3",
+        "nicnicboss.nicnicboss-sayo",
+        "nicnicboss.nicnicboss-sayodevice-no-deskmat-remake",
+        "nicnicboss.nicnicboss-sayodevice-no-deskmat-v3",
+        "nicnicboss.nicnicboss-sayodevice-v2",
+        "nicnicboss.nicnicboss-up-arrow-pack",
+        "nicnicboss.nicnicboss-up-arrow-pack-v2",
+        "nobody.questionable-mouse",
+        "norfolk.norfolks-bloody-a70x-clickpack",
+        "notusefulgd.microsoft-mouse",
+        "npesta.clicks",
+        "nywall.akko-ocean-blue-switches",
+        "nywall.blueswitch",
+        "nywall.blueswitch-v2",
+        "nywall.fwg502",
+        "nywall.kyoukixnywalsayoclickpack",
+        "nywall.microsoft-wired-keyboard",
+        "nywall.nywalls-bloody-al90-mouse",
+        "nywall.royal-kludge-r75-up-arrow",
+        "nywall.whatclick",
+        "nywalll.akko-keyboard",
+        "nywalll.nice-clicks",
+        "oli.adf-g203",
+        "oli.adf-sayo",
+        "oli.adf-sayo-no-deskmat",
+        "oli.adf-sayo-v2",
+        "oli.adf-sayo-v3",
+        "oli.adf-vipermini",
+        "oli.asayo",
+        "oli.razer-huntsman-black-analog-switches",
+        "oli.razer-huntsman-mini",
+        "oli.rewarny-up-arrow",
+        "paqoe.paqoe-keyboard",
+        "paqoe.paqoe-new-mouse",
+        "paulaction.pauls-wooting-clicks-v2",
+        "peppy.osuhit",
+        "percatp.piano-key",
+        "platten.glorious-model-o",
+        "platten.sayodevice-jade-switches",
+        "proojw123.razermini",
+        "puckl.puckl-sayodevice-o3c-v3",
+        "purel.purels-up-arrow",
+        "qewel.roccat-kone-pro-mouse-sound",
+        "quiriuz.epomaker-rt100-spacebar",
+        "rasp.raspsayov2-enhanced",
+        "rokr.rokrs-razer-blackwidow-v4-pro",
+        "rokr.rokrs-sayodevice-o3c",
+        "ryzvon.pro-x-superlight-2-dex",
+        "sakatnex.ardor-gaming-phantom-pro-v2",
+        "sdslayer.sdslayer-click-pack",
+        "secantgd.secants-mouse-click",
+        "sjunlee.g502xplus",
+        "sjunlee.sjunlee-clicks-v5",
+        "sne4ken.sayodevice-lekker-l45",
+        "soapy.optical-t2-mouse",
+        "soapy.soapy-up-arrow",
+        "somerandomperson.sayolol",
+        "sony.gran-turismo-7",
+        "spaceuk.clicks",
+        "straybomb.g203",
+        "straybomb.g402",
+        "straybomb.razer-blackwidow-keyboard",
+        "surge.sayo-click-pack-v4",
+        "sushilaps.laps-bloody-a60",
+        "sushilaps.laps-bloody-a60-remake",
+        "sushilaps.laps-bloody-mouse-v7",
+        "sushilaps.laps-up-arrow",
+        "svenwastaken.viper-8k-but-sounds-different",
+        "swim1x.faze",
+        "tbmblueflame.noel-click",
+        "theggx.theggx-sayodevice-03c",
+        "therealadbi.corsair-k70-up-arrow",
+        "therealbengkoy.mchose-ace-60-pro-spacebar",
+        "therealbengkoy.ps4-r1-button-controller-sound",
+        "tobyn.tobyn-rog-mouse",
+        "trick.trick-clicks",
+        "trikehard.trikehards-controller-click-pack-v2",
+        "trusta.clicks",
+        "unami.aula-0-key",
+        "unami.lus-clicks",
+        "unami.unami-sayo-v2",
+        "unami.up-arrow-v2",
+        "unknown.alloy-fps-pro-uparrow",
+        "unknown.cherrymx-linear",
+        "unknown.click3",
+        "unknown.click-1",
+        "unknown.click-2",
+        "unknown.click-release-1",
+        "unknown.click-release-2",
+        "unknown.gazonk",
+        "unknown.logitech---g102",
+        "unknown.logitech-g502-hero",
+        "unknown.metronome",
+        "unknown.mouse-click-6",
+        "unknown.mouse-click-7",
+        "unknown.pacitys",
+        "unknown.r75",
+        "unknown.razer-basilisk-v3",
+        "unknown.sayo-device",
+        "unknown.sayodevice-idk",
+        "unknown.screen-tap-1",
+        "unknown.soft-keyboard",
+        "unknown.space-bar-1",
+        "unknown.space-bar-2",
+        "unknown.up-arrow-1",
+        "unknown.up-arrow-2",
+        "unknown.up-arrow-3",
+        "unknown.up-arrow-4",
+        "unknown.up-arrow-5",
+        "unknown.viper-8k",
+        "unknown.viper-mouse",
+        "unknown.viperpack_v2_5",
+        "unknown.wooting-80he-spacebar",
+        "unknown.wooting-80he-up-arrow",
+        "uyla.uyla-ctrl",
+        "uyla.uyla-spam",
+        "verdantis.tv-controller-click",
+        "viper.spacebar",
+        "vladuwka12.spacebar",
+        "vornex.hathor-orange-switches",
+        "vortrox.vortrox-click-pack",
+        "vortrox.voxtrox-click-pack-lite",
+        "wardh.reddragon-visnu",
+        "wardh.wardhs-akko-cream-blue-spacebar",
+        "wardh.wardhs-g502",
+        "wardh.wardhs-reddragon-keyboard-blueswitch",
+        "whimsyy.average-mouse-click",
+        "whizkid05.whizkid05-click-pack",
+        "wpopoff.wpopoff-clicks",
+        "wpopoff.wpopoff-november-2026",
+        "xenithael.cap-gun-clicks",
+        "xer0.xer0s-blackwidow-v3-up-arrow",
+        "xrze.logitech-g-pro-x-superlight-mouse",
+        "yen.viper-8k",
+        "yesimapotato.aula-hero-68-he",
+        "yesimapotato.aula-hero-68-he-v2",
+        "yesimapotato.yesimapotatos-awful-keyboard-spacebar",
+        "yesimapotato.yesimapotatos-awful-keyboard-up-arrow",
+        "yesimapotato.yesimapotatos-laptop-left-ctrl",
+        "yesimapotato.yesimapotatos-sayo-device-no-deskmat",
+        "zeronium.zeroniums-keyboard",
+        "zfxnt.zfxnts-g502-hero",
+        "ziko.zikos-uparrow",
+        "zoink.clicks",
+        "zoink.clicks2",
+        "zoink.zoink-click-pack",
+        "zoink.zoink-clicks-1e",
+        "zoink.zoink-newest",
+        "zoink.zoinks-wooting-80he",
+        "zorte.zortes-za-wooting-80he",
+        "zwild.razer-deathadder-elite",
+        "zxsetj.zxsetj-up-arrow-pack"
+      ]
+    },
+    "all": {
+      "file": "Bundles/all.packgen-bundle.zip",
+      "packs": [
+        "0pacity.0pacitys-clicks-v2",
+        "aceofspades.bloody",
+        "acer.acer-spare-mouse",
+        "activision.hit-marker-cod",
+        "alanwalker.spectre",
+        "alex.alexg502",
+        "alguienengdxd.my-spacebar",
+        "alicemiku.alices-sayodevice-o3c",
+        "andarian.andarians-g502-hero",
+        "andarian.andarians-keyboard-enter-key",
+        "andarian.andarians-laptop-spacebar-v2",
+        "andarian.andarians-mobile-taps",
+        "andarian.andarians-mobile-taps-v2",
+        "andarian.andarians-sayodevice-no-deskmat",
+        "andarian.andarians-sayodevice-no-deskmat-v3",
+        "andarian.andarians-sayodevice-o3c",
+        "andarian.andarians-sayodevice-o3c-v2",
+        "andarian.andarians-spacebar",
+        "andarian.andarians-up-arrow",
+        "andarian.aula-f75-up-arrow",
+        "andarian.cheap-logitech-mouse",
+        "andarian.deepwooting-spam-version",
+        "andarian.gateron-yellow-switches",
+        "andarian.hp-elitebook-laptop-spacebar",
+        "andarian.keychron-k4-up-arrow",
+        "andarian.logitech-mx-anywhere-2s",
+        "andarian.rattly-leobog-numpad-key",
+        "andarians.andarians-sayo-v5",
+        "andarianwx.andarians-minus-key",
+        "andarianwx.andarians-sayo-device-v3",
+        "andarianwx.andarians-sayo-no-deskmat-alpha",
+        "anthony.anthonys-sayodevice-o3c-click",
+        "asyo.sayo-clicks",
+        "axi.axi-sayo-v4",
+        "ayso.ajazz-ak680max-fn-key",
+        "azurized.azurizeds-60he-pbtkeycaps",
+        "baguettegun.aula-f75-pack",
+        "ballball.bonk",
+        "bbobxd.mobile-ground-tap",
+        "beat.bubbly-pops",
+        "beat.playstation-5-dualsense-controller",
+        "beats.osu-hit-copy",
+        "big-john.big-johns-sayodevice",
+        "bitah.gmmk-pro",
+        "bitah.rk61-up-arrow",
+        "bitah.sayodevice-o3c-v2",
+        "bobobobobobobo.bo-clicks",
+        "brawl-stars.starr-drop",
+        "caapie.razor-huntsman-v4",
+        "carbonatedmilk.carbonatedmilk-model-o-v2",
+        "catkgaming.cats-mouse",
+        "catkgaming.cats-sayo-v2",
+        "catkgaming.cats-sayodevice",
+        "chickenstrip720.c-q-cumber",
+        "ciganxxx.logitech-g-pro",
+        "clicksounds.default",
+        "clowdy.clowdys-aula-keyboard",
+        "coop.cardoorslam",
+        "coop.deskhit",
+        "crtain4.crtain4-up-arrow",
+        "cursed.clicks",
+        "cursed.cursed-clicks-2023",
+        "cut1eee.cherrymx-linear-red",
+        "cuuh.laptop-spacebar",
+        "dewbss.dewbss-wooting-80he",
+        "discord.ping",
+        "doggie.clicks",
+        "doggie.doggie-click-pack",
+        "doggie.doggie-clicks-december-2025",
+        "doggie.doggie-g502-hero",
+        "doggie.doggie-new-clicks-2026",
+        "doggie.doggies-newest-july-2026-clicks",
+        "exparaigon.normiepack",
+        "faazies.faazies-horrible-keyboard",
+        "fazessz.sayodevice-gateron-jade-pro",
+        "fin3k.fin3k-clickpack-2026",
+        "fluffygmd.fluffygmd-apexprotkl",
+        "fluffynator.used-logitech-g305-mouse",
+        "fluffyzeo.goofypack",
+        "fluffyzeo.vxe-r1-pro-max",
+        "fluffyzeo.zeos-razer-deathadder",
+        "flushymelon.flushymelons-yunzii-x71",
+        "fredus.fredus-clicks",
+        "g4b1.g4b1-gateron-yellow-switches",
+        "gdiefer.windows-xp-bootup",
+        "george-thorogood.bad-to-the-bone",
+        "glvssy.steam-deck-triggers",
+        "hilol.hilols-wooting-60-he-v2",
+        "hor1zon-gd.anker-mouse-1",
+        "ian.ians-mobile-taps",
+        "icedagger.icedaggers-keypad-0-click",
+        "idisagrreee.idisagrree-mouse-pack",
+        "imsgdo.aa-mr1d9tb",
+        "insast.redragon-k630",
+        "isaac.logitech-g413-tkl",
+        "iyaross.atk-a9-plus-2-0",
+        "iyaross.cidoo-qk100-arrow-up",
+        "justadude64.lenovo-wired-mouse---sm50f76959",
+        "kazagd.kazagds-sayo",
+        "kingsammelot.kingsammelot-boing",
+        "klyric.russiangyat",
+        "koraii.congregation",
+        "kwoojek.kwoojeks-clicks",
+        "lawfuldmcboo.creamy-clicks",
+        "lawfuldmcboo.lawfuls-clicks",
+        "lazai.old-office-mouse",
+        "lofracotestinogd.electro-mouse",
+        "loliklee.monsgeek-fun-60-pro",
+        "lolwut.lolwut-click-pack",
+        "luke.lukes-toy-gun",
+        "lulildo.redragon-kumara-k552-2",
+        "m4rk.m4rks-clicks",
+        "m4rk.m4rks-logitech-g502",
+        "m4rk.m4rks-viper-8k",
+        "m4rk.m4rkviperv5",
+        "m5pon4ik.royal-kludge-r75",
+        "maddiemewmews.model-f77",
+        "main.logitech-mx-anywhere-2s",
+        "markiethecatlover.wooting-60he",
+        "markiethecatlover.wooting-uwu",
+        "mdk.dash",
+        "microsoft.critical-stop",
+        "microsoft.user-account-control",
+        "microsoft.win-usb",
+        "microsoft.windows-7-ding",
+        "minecraftweed.gfmeowpack",
+        "montypie.montys-clicks",
+        "movistar.balam-rush-hero",
+        "mrzarii.mrzariis-sayo-o3c",
+        "mrzarii.mrzariis-tokb-t68-up-arrow",
+        "murzik.dexp-rapier-up",
+        "murzikmrt.dexp-rapier-w",
+        "murzikmrt.murzya-pack",
+        "murzikmrt.pukanya",
+        "mystman12.baldis-basics-door",
+        "ne-znay.klick-mishi",
+        "neiro.clicks",
+        "neiro.exens-sayodevice-o3c",
+        "neiro.neiro-click-pack",
+        "nemcefilik.hator-keyboard-arrows-click",
+        "nexusgd.nexusgd",
+        "nhay.msterbran",
+        "nicnicboss.nicnicboss-g502",
+        "nicnicboss.nicnicboss-logitech-g502-v2",
+        "nicnicboss.nicnicboss-logitech-g-pro-x-superlight",
+        "nicnicboss.nicnicboss-razer-basilisk-v3",
+        "nicnicboss.nicnicboss-sayo",
+        "nicnicboss.nicnicboss-sayodevice-no-deskmat-remake",
+        "nicnicboss.nicnicboss-sayodevice-no-deskmat-v3",
+        "nicnicboss.nicnicboss-sayodevice-v2",
+        "nicnicboss.nicnicboss-up-arrow-pack",
+        "nicnicboss.nicnicboss-up-arrow-pack-v2",
+        "nobody.questionable-mouse",
+        "norfolk.norfolks-bloody-a70x-clickpack",
+        "notusefulgd.microsoft-mouse",
+        "npesta.clicks",
+        "npesta.ohmygod",
+        "nywall.akko-ocean-blue-switches",
+        "nywall.blueswitch",
+        "nywall.blueswitch-v2",
+        "nywall.fwg502",
+        "nywall.kyoukixnywalsayoclickpack",
+        "nywall.microsoft-wired-keyboard",
+        "nywall.nywalls-bloody-al90-mouse",
+        "nywall.royal-kludge-r75-up-arrow",
+        "nywall.whatclick",
+        "nywalll.akko-keyboard",
+        "nywalll.nice-clicks",
+        "oli.adf-g203",
+        "oli.adf-sayo",
+        "oli.adf-sayo-no-deskmat",
+        "oli.adf-sayo-v2",
+        "oli.adf-sayo-v3",
+        "oli.adf-vipermini",
+        "oli.asayo",
+        "oli.razer-huntsman-black-analog-switches",
+        "oli.razer-huntsman-mini",
+        "oli.rewarny-up-arrow",
+        "paqoe.paqoe-keyboard",
+        "paqoe.paqoe-new-mouse",
+        "paulaction.pauls-wooting-clicks-v2",
+        "peppy.osuhit",
+        "percatp.piano-key",
+        "platten.glorious-model-o",
+        "platten.sayodevice-jade-switches",
+        "promi3ls.fahhhhh",
+        "proojw123.razermini",
+        "puckl.puckl-sayodevice-o3c-v3",
+        "purel.purels-up-arrow",
+        "qewel.roccat-kone-pro-mouse-sound",
+        "quiriuz.epomaker-rt100-spacebar",
+        "rasp.raspsayov2-enhanced",
+        "riot.swag",
+        "roblox.gravitycoil",
+        "robtop.gd-death",
+        "rokr.rokrs-razer-blackwidow-v4-pro",
+        "rokr.rokrs-sayodevice-o3c",
+        "ryzvon.pro-x-superlight-2-dex",
+        "sakatnex.ardor-gaming-phantom-pro-v2",
+        "sdslayer.sdslayer-click-pack",
+        "secantgd.secants-mouse-click",
+        "shadowbeatz.abyss-of-darkness-dash-orb",
+        "sjunlee.g502xplus",
+        "sjunlee.sjunlee-clicks-v5",
+        "sne4ken.sayodevice-lekker-l45",
+        "soapy.optical-t2-mouse",
+        "soapy.soapy-up-arrow",
+        "somerandomperson.sayolol",
+        "sony.gran-turismo-7",
+        "spaceuk.clicks",
+        "stormwave.fireinthehole",
+        "straybomb.g203",
+        "straybomb.g402",
+        "straybomb.razer-blackwidow-keyboard",
+        "surge.sayo-click-pack-v4",
+        "sushilaps.laps-bloody-a60",
+        "sushilaps.laps-bloody-a60-remake",
+        "sushilaps.laps-bloody-mouse-v7",
+        "sushilaps.laps-up-arrow",
+        "svenwastaken.viper-8k-but-sounds-different",
+        "swim1x.faze",
+        "tacobell.bell",
+        "tada.tada",
+        "tbmblueflame.noel-click",
+        "theggx.theggx-sayodevice-03c",
+        "therealadbi.corsair-k70-up-arrow",
+        "therealbengkoy.mchose-ace-60-pro-spacebar",
+        "therealbengkoy.ps4-r1-button-controller-sound",
+        "therealkeanan00.uwu",
+        "tiktok.tiktok",
+        "tobyn.tobyn-rog-mouse",
+        "trick.trick-clicks",
+        "trikehard.trikehards-controller-click-pack-v2",
+        "trusta.clicks",
+        "unami.aula-0-key",
+        "unami.lus-clicks",
+        "unami.unami-sayo-v2",
+        "unami.up-arrow-v2",
+        "unknown.21-click-sound",
+        "unknown.alloy-fps-pro-uparrow",
+        "unknown.aughhh",
+        "unknown.cherrymx-linear",
+        "unknown.click3",
+        "unknown.click-1",
+        "unknown.click-2",
+        "unknown.click-release-1",
+        "unknown.click-release-2",
+        "unknown.el-gato",
+        "unknown.gazonk",
+        "unknown.hamburger",
+        "unknown.huh",
+        "unknown.logitech---g102",
+        "unknown.logitech-g502-hero",
+        "unknown.metalpipe",
+        "unknown.metronome",
+        "unknown.mouse-click-6",
+        "unknown.mouse-click-7",
+        "unknown.pacitys",
+        "unknown.plate",
+        "unknown.pluh",
+        "unknown.r75",
+        "unknown.razer-basilisk-v3",
+        "unknown.sayo-device",
+        "unknown.sayodevice-idk",
+        "unknown.screen-tap-1",
+        "unknown.snd-mystery",
+        "unknown.soda",
+        "unknown.soft-keyboard",
+        "unknown.space-bar-1",
+        "unknown.space-bar-2",
+        "unknown.spongebob-bwomp",
+        "unknown.sweet-kitty-meow",
+        "unknown.up-arrow-1",
+        "unknown.up-arrow-2",
+        "unknown.up-arrow-3",
+        "unknown.up-arrow-4",
+        "unknown.up-arrow-5",
+        "unknown.viper-8k",
+        "unknown.viper-mouse",
+        "unknown.viperpack_v2_5",
+        "unknown.wateronthehill",
+        "unknown.wooting-80he-spacebar",
+        "unknown.wooting-80he-up-arrow",
+        "uproxide.awdangit",
+        "uyla.uyla-ctrl",
+        "uyla.uyla-spam",
+        "verdantis.tv-controller-click",
+        "vine.boom",
+        "viper.spacebar",
+        "vladuwka12.spacebar",
+        "vornex.hathor-orange-switches",
+        "vortrox.vortrox-click-pack",
+        "vortrox.voxtrox-click-pack-lite",
+        "wardh.reddragon-visnu",
+        "wardh.wardhs-akko-cream-blue-spacebar",
+        "wardh.wardhs-g502",
+        "wardh.wardhs-reddragon-keyboard-blueswitch",
+        "waterflame.bwomp",
+        "whimsyy.average-mouse-click",
+        "whizkid05.whizkid05-click-pack",
+        "wpopoff.wpopoff-clicks",
+        "wpopoff.wpopoff-november-2026",
+        "wulzy.gdcologne",
+        "xenithael.cap-gun-clicks",
+        "xer0.xer0s-blackwidow-v3-up-arrow",
+        "xrze.logitech-g-pro-x-superlight-mouse",
+        "yen.viper-8k",
+        "yesimapotato.aula-hero-68-he",
+        "yesimapotato.aula-hero-68-he-v2",
+        "yesimapotato.yesimapotatos-awful-keyboard-spacebar",
+        "yesimapotato.yesimapotatos-awful-keyboard-up-arrow",
+        "yesimapotato.yesimapotatos-laptop-left-ctrl",
+        "yesimapotato.yesimapotatos-sayo-device-no-deskmat",
+        "zeronium.zeroniums-keyboard",
+        "zfxnt.zfxnts-g502-hero",
+        "ziko.zikos-uparrow",
+        "zoink.clicks",
+        "zoink.clicks2",
+        "zoink.zoink-click-pack",
+        "zoink.zoink-clicks-1e",
+        "zoink.zoink-newest",
+        "zoink.zoinks-wooting-80he",
+        "zorte.zortes-za-wooting-80he",
+        "zwild.razer-deathadder-elite",
+        "zxsetj.zxsetj-up-arrow-pack"
+      ]
+    }
+  }
+}
