@@ -1,1 +1,1 @@
-This is a temporary repository that will eventually replace the content of clicksounds/clicks.
+This repository will eventually replace clicksounds/clicks.
